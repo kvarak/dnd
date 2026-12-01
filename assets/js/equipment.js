@@ -1,7 +1,8 @@
 ///////////////////////////////////////
 // Equipment Page - Google Sheets Data Loading with DataTables
-// Fetches equipment data from Google Sheets, caches in localStorage,
-// and displays in searchable DataTable with column filters and anchor linking
+// Fetches equipment data from Google Sheets (gviz endpoint), caches in
+// localStorage and displays in searchable DataTable with column filters
+// and anchor linking
 ///////////////////////////////////////
 
 $(document).ready(function() {
@@ -9,8 +10,30 @@ $(document).ready(function() {
 
   // Cache settings (1 hour = 1 * 60 * 60 * 1000 milliseconds)
   var CACHE_DURATION = 1 * 60 * 60 * 1000;
-  var CACHE_KEY = 'equipment_data';
-  var CACHE_TIMESTAMP_KEY = 'equipment_timestamp';
+  var CACHE_KEY = 'equipment_data_v2';
+  var CACHE_TIMESTAMP_KEY = 'equipment_timestamp_v2';
+
+  var SHEET_URL = 'https://docs.google.com/spreadsheets/d/1xUNZ5xcqvfepphKklfj4HQ3CbSyk342a3eIMTnSAKUY/gviz/tq?tqx=out:json&headers=1';
+
+  // Parse Google gviz response into an array of row objects keyed by column label
+  function parseGvizEquipment(text) {
+    var json = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
+    var labels = json.table.cols.map(function(col) { return col.label; });
+
+    return json.table.rows.map(function(row) {
+      var obj = {};
+      labels.forEach(function(label, i) {
+        if (!label) return;
+        var cell = row.c[i];
+        obj[label] = (cell && cell.v != null) ? String(cell.f || cell.v) : '';
+      });
+      return obj;
+    }).filter(function(row) { return row['Item']; });
+  }
+
+  function isValidEquipmentData(data) {
+    return Array.isArray(data) && data.length > 0 && data[0]['Item'];
+  }
 
   function loadEquipment() {
     // Check if we have cached data and it's still valid
@@ -18,10 +41,24 @@ $(document).ready(function() {
     var cacheTimestamp = localStorage.getItem(CACHE_TIMESTAMP_KEY);
     var now = new Date().getTime();
 
+    var parsedData = null;
     if (cachedData && cacheTimestamp && (now - parseInt(cacheTimestamp)) < CACHE_DURATION) {
+      try {
+        parsedData = JSON.parse(cachedData);
+      } catch (e) {
+        parsedData = null;
+      }
+      // Discard corrupt or invalid cache entries
+      if (!isValidEquipmentData(parsedData)) {
+        parsedData = null;
+        localStorage.removeItem(CACHE_KEY);
+        localStorage.removeItem(CACHE_TIMESTAMP_KEY);
+      }
+    }
+
+    if (parsedData) {
       // Use cached data
       document.getElementById("alert").innerHTML = 'Using cached equipment data. <button id="refresh-btn" class="btn btn-sm btn-outline-secondary ml-2">Refresh from Google Sheets</button>';
-      var parsedData = JSON.parse(cachedData);
       processEquipmentData(parsedData);
 
       // Add refresh button functionality
@@ -39,9 +76,14 @@ $(document).ready(function() {
   }
 
   function downloadEquipmentData() {
-    fetch("https://opensheet.elk.sh/1xUNZ5xcqvfepphKklfj4HQ3CbSyk342a3eIMTnSAKUY/1")
-      .then((res) => res.json())
-      .then((data) => {
+    fetch(SHEET_URL)
+      .then((res) => res.text())
+      .then((text) => {
+        var data = parseGvizEquipment(text);
+        if (!isValidEquipmentData(data)) {
+          throw new Error("Unexpected data format from Google Sheets");
+        }
+
         // Cache the downloaded data
         localStorage.setItem(CACHE_KEY, JSON.stringify(data));
         localStorage.setItem(CACHE_TIMESTAMP_KEY, new Date().getTime().toString());
@@ -54,9 +96,16 @@ $(document).ready(function() {
         // Try to use cached data as fallback
         var cachedData = localStorage.getItem(CACHE_KEY);
         if (cachedData) {
-          document.getElementById("alert").innerHTML += " Using cached data as fallback.";
-          var parsedData = JSON.parse(cachedData);
-          processEquipmentData(parsedData);
+          var parsedData = null;
+          try {
+            parsedData = JSON.parse(cachedData);
+          } catch (e) {
+            parsedData = null;
+          }
+          if (isValidEquipmentData(parsedData)) {
+            document.getElementById("alert").innerHTML += " Using cached data as fallback.";
+            processEquipmentData(parsedData);
+          }
         }
       });
   }

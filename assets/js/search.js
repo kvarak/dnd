@@ -139,9 +139,9 @@ function loadSpells() {
 
 // Load and parse equipment data
 function loadEquipment() {
-  // Check cache first
-  const cachedEquipment = getCachedData('dnd_equipment');
-  if (cachedEquipment) {
+  // Check cache first (ignore empty results from earlier failed fetches)
+  const cachedEquipment = getCachedData('dnd_equipment_v2');
+  if (Array.isArray(cachedEquipment) && cachedEquipment.length > 0) {
     searchData.push(...cachedEquipment);
     equipmentLoaded = true;
     console.log('Loaded ' + cachedEquipment.length + ' equipment items from cache');
@@ -149,22 +149,30 @@ function loadEquipment() {
     return;
   }
 
-  // Fetch from Google Sheets
-  const equipmentSheetUrl = 'https://opensheet.elk.sh/1xUNZ5xcqvfepphKklfj4HQ3CbSyk342a3eIMTnSAKUY/1';
+  // Fetch from Google Sheets (gviz endpoint)
+  const equipmentSheetUrl = 'https://docs.google.com/spreadsheets/d/1xUNZ5xcqvfepphKklfj4HQ3CbSyk342a3eIMTnSAKUY/gviz/tq?tqx=out:json&headers=1';
 
   fetch(equipmentSheetUrl)
-    .then(response => response.json())
-    .then(data => {
+    .then(response => response.text())
+    .then(text => {
+      const json = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
+      const labels = json.table.cols.map(col => col.label);
+      const getCell = (row, label) => {
+        const i = labels.indexOf(label);
+        const cell = i !== -1 ? row.c[i] : null;
+        return (cell && cell.v != null) ? String(cell.f || cell.v) : '';
+      };
+
       const equipmentData = [];
 
-      data.forEach(row => {
-        if (!row.Item) return;
+      json.table.rows.forEach(row => {
+        const itemName = getCell(row, 'Item').trim();
+        if (!itemName) return;
 
-        const itemName = row.Item.trim();
-        const description = row.Description || '';
-        const category = row.Category || '';
-        const price = row.Price || '';
-        const weight = row.Weight || '';
+        const description = getCell(row, 'Description');
+        const category = getCell(row, 'Category');
+        const price = getCell(row, 'Price');
+        const weight = getCell(row, 'Weight');
 
         // Generate anchor ID matching equipment.html
         const itemAnchor = itemName.replace(/[^a-zA-Z0-9\s-]/g, '')
@@ -184,7 +192,9 @@ function loadEquipment() {
       });
 
       searchData.push(...equipmentData);
-      setCachedData('dnd_equipment', equipmentData); // Cache for future
+      if (equipmentData.length > 0) {
+        setCachedData('dnd_equipment_v2', equipmentData); // Cache for future
+      }
       console.log('Loaded ' + equipmentData.length + ' equipment items for search (cached)');
       equipmentLoaded = true;
       updateSearchStatus();
