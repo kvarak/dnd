@@ -333,6 +333,25 @@ summary p {
   }
 }
 
+/* An .infoarea placed directly inside .columns becomes the last column */
+@media only screen and (min-width: 1025px) {
+  .columns:has(> .infoarea) {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  .columns:has(> .infoarea) > ul {
+    flex: 3;
+    column-count: 3;
+  }
+  .columns > .infoarea {
+    flex: 1;
+    float: none;
+    max-width: none;
+    margin: 5px 10px 5px 0;
+  }
+}
+
 /* Helps tables line up properly when used inside columns */
 .columnstwo table { width: 95%; }
 .columnsthree table { width: 95%; }
