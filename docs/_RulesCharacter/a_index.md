@@ -9,6 +9,7 @@ type: index
 <h5><a href="../RulesCharacter/a_index.html#internal-character">The Character</a></h5>
 <a href="../RulesCharacter/a_index.html#internal-CharacterCreation">Character Creation</a><br/>
 <a href="../RulesCharacter/a_index.html#internal-AbilityChecks">Ability Checks</a><br/>
+<a href="../RulesCharacter/a_index.html#internal-Exhaustion">Exhaustion</a><br/>
 <a href="../RulesCharacter/a_index.html#internal-Herbalism">Herbalism</a><br/>
 <a href="../RulesCharacter/a_index.html#internal-Hitpoints">Hit Points</a><br/>
 <a href="../RulesCharacter/a_index.html#internal-Inspiration">Inspiration</a><br/>
@@ -58,6 +59,31 @@ The first step when playing is to create a character. All classes and folk can b
     The three main rolls of the game — the ability check, the saving throw, and the attack roll — rely on your ability scores. Roll a d20, add an ability modifier derived from one of the six ability scores, and compare the total to a target number.
 
     If you are proficient with the saving throw, the weapon you are attacking with or the appropriate skill while making an ability check, additionally add your proficiency bonus.
+
+-   ### <a class="internal-link" name="internal-Exhaustion">Exhaustion</a>
+
+    Exhaustion is measured in six levels. Each level imposes increasingly severe penalties on your character. Each time you gain Exhaustion, you gain 1 level; levels stack.
+
+    -- For every level, subtract 2 from every d20 test; attack rolls, ability checks and saving throws.
+
+    -- For every level, reduce your Speed by 5 feet.
+
+    -- At 6 levels, you die.
+
+    -- Finishing a Long Rest removes 1 level. When your level reaches 0, the condition ends.
+
+    <div class="block classTable frame" markdown="1">
+
+    | Exhaustion |  d20 |  Speed |
+    |:----------:|:----:|:------:|
+    |     1      |  -2  |  -5 ft |
+    |     2      |  -4  | -10 ft |
+    |     3      |  -6  | -15 ft |
+    |     4      |  -8  | -20 ft |
+    |     5      | -10  | -25 ft |
+    |     6      | dead |   dead |
+
+    </div>
 
 -   ### <a class="internal-link" name="internal-Herbalism">Herbalism</a>
 
