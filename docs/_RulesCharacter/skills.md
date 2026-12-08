@@ -498,7 +498,7 @@ In terms of the game, medicine should be treated as much more of an art than a s
 
 <details><summary>Battlefield Medicine</summary>
 
-No stranger to the frontlines, you have experience with treating wounds immediately when they occur, allowing you to mend wounds quickly and get your allies back in the fight. You have ***Expertise*** on checks to stabilize, checks made to remove injury effects and checks made with a healer’s kit during a short rest. Additionally, during a short rest you can use a healer’s kit to heal a stabilized creature; that creature regains 1 hit point.
+No stranger to the frontlines, you have experience with treating wounds immediately when they occur, allowing you to mend wounds quickly and get your allies back in the fight. You have ***Expertise*** on checks to stabilize, checks made to remove injury effects and checks made with a healer's kit during a short rest. Additionally, during a short rest you can use a healer's kit to heal a stabilized creature; that creature regains 1 hit point.
 </details>
 
 <details><summary>Detoxification</summary>
@@ -509,7 +509,7 @@ Grants Expertise to identify a poison affecting a patient's health, as well as t
 ##### Leeches
 **A jar of leeches**
 
-Can be bought (use price, weight and usage die as healer’s kit). By spending a foraging travel action in wetlands, you can automatically increase the usage die one step (max d12).
+Can be bought (use price, weight and usage die as healer's kit). By spending a foraging travel action in wetlands, you can automatically increase the usage die one step (max d12).
 </div>
 </details>
 
@@ -535,7 +535,7 @@ You are fully aware of how most conditions are caused by imbalance on the humors
 ##### Leeches
 **A jar of leeches**
 
-Can be bought (use price, weight and usage die as healer’s kit). By spending a foraging travel action in wetlands, you can automatically increase the usage die one step (max d12).
+Can be bought (use price, weight and usage die as healer's kit). By spending a foraging travel action in wetlands, you can automatically increase the usage die one step (max d12).
 </div>
 </details>
 

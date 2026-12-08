@@ -525,8 +525,8 @@ If you are smart and knowledgeable, or want to learn a new proficiency, this is 
     You are an able physician, allowing you to mend wounds quickly and get your allies back in the fight.
     <br/>&dash; Increase your **Wisdom** score by 1.
     <br/>&dash; You gain proficiency with the Medicine skill. If already proficient, you gain advantage on all checks you make with it.
-    <br/>&dash; When you use a healer’s kit to stabilize a dying creature, that creature also regains 1 hit point.
-    <br/>&dash; During a short rest, you can spend one use of a healer’s kit to tend to a creature and restore 1d8 + 4 hit points to it, plus additional hit points equal to the creature’s maximum number of Hit Dice. The creature can’t regain hit points from this feat again until it finishes a long rest.
+    <br/>&dash; When you use a healer's kit to stabilize a dying creature, that creature also regains 1 hit point.
+    <br/>&dash; During a short rest, you can spend one use of a healer's kit to tend to a creature and restore 1d8 + 4 hit points to it, plus additional hit points equal to the creature’s maximum number of Hit Dice. The creature can’t regain hit points from this feat again until it finishes a long rest.
 
 -   ### Historian
     Your study of history rewards you with the following benefits:

@@ -39,7 +39,7 @@ There are two kinds of rests, short and long.
   ##### Healer's kit
   *(5 gp, 3 lbs)*
 
-  You can also use a Healer’s kit to bind wounds and apply simple first aid during a short rest. Make a **DC 10 Wisdom** (Medicine) check to treat a creature that was damaged within the last 10 minutes. On a success, the target can expend 1 **Hit Hie** to heal, plus 1 additional die for each 10 points you exceed the DC.
+  You can also use a Healer's kit to bind wounds and apply simple first aid during a short rest. Make a **DC 10 Wisdom** (Medicine) check to treat a creature that was damaged within the last 10 minutes. On a success, the target can expend 1 **Hit Die** to heal, plus 1 additional die for each 10 points you exceed the DC.
 
   You can also, as an action, spend one use to stabilize a creature that has 0 hit points, without needing to make a Wisdom (Medicine) check.
 
