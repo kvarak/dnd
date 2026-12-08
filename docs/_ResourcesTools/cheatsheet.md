@@ -240,7 +240,7 @@ Attack an **undetected** target: attack with **adv.**. On hit vs Humanoid: Const
 
 <span class="tag">Unconscious</span> - incapacitated, prone, drop held items; auto-fail STR/DEX saves; attacks against = adv.; hits within 5 ft = critical
 
-<span class="tag">Exhaustion</span> - 1: disadv. on checks; 2: ½ speed; 3: disadv. attacks & saves; 4: HP max halved; 5: speed 0; 6: death
+<span class="tag">Exhaustion</span> - for each exhaustion level subtract 2 from all d20 rolls and reduce your speed by 5 ft; at 6 you're dead
 </div>
 
 </div> <!-- END conditions grid -->
