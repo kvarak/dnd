@@ -751,7 +751,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   **Armor Class**   10<br/>
   **Hit Points** 	  11 (2d8 + 2)<br/>
-  **Speed** 			  10 ft, fly 60 ft
+  **Speed** 			  40 ft
 
   </td></tr>
   <tr><td><hr></td></tr>
