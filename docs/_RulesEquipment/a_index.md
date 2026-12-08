@@ -26,9 +26,9 @@ When you create your character, you receive equipment and starting money based o
 
 <div class="columnstwo">
 
-- <img src='https://i.pinimg.com/originals/3a/66/9c/3a669cd33c5111e8d2836e497f7defac.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-10.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/736x/67/10/0c/67100cfd9efe8a3883f969b2e67e6d3d.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-11.jpg' style='width:100%;padding:5px' />
 
 </div>
 
@@ -71,13 +71,13 @@ When you create your character, you receive equipment and starting money based o
 
     <div class="block classTable frame" markdown="1">
 
-    | Flask | (Average) Uses | Cost |
-    |:------|:--------------:|:----:|
-    | d12 | 20 | 15 x [base potion cost]
-    | d10 | 14 | 10 x [base potion cost]
-    | d8 | 9 | 6 x [base potion cost]
-    | d6 | 3 | 3 x [base potion cost]
-    | d4 | 1 | 1.5 x [base potion cost]
+    | Flask | Cost |
+    |:------|:----:|
+    | d12 | 15 x [base potion cost]
+    | d10 | 10 x [base potion cost]
+    | d8 | 6 x [base potion cost]
+    | d6 | 3 x [base potion cost]
+    | d4 | 1.5 x [base potion cost]
 
     </div>
 
@@ -130,21 +130,21 @@ When you create your character, you receive equipment and starting money based o
 
 <div class="columnstwo">
 
-- <img src='https://i.pinimg.com/736x/5e/56/a3/5e56a3d96f31eade0cf1eba6b9d6c7a5.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-01.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/originals/47/6f/23/476f2342fc5a87e734f34305eadb5732.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-02.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/originals/22/b7/2d/22b72de1af0d2c7df27b81739cb98436.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-03.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/originals/e2/2c/93/e22c934908414708576d409b40e70a0a.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-04.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/originals/c2/10/66/c210667009c0b08cbf8d2206e8cbdc26.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-05.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://explorednd.com/wp-content/uploads/2021/06/Adventuring-Equipment.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-06.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/originals/79/8e/1a/798e1aa9e6eb35a7104ef3664adcca19.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-07.jpg' style='width:100%;padding:5px' />
 
-- <img src='https://i.pinimg.com/736x/6f/cc/18/6fcc1839e5d5ea96931c244fa1069d47.jpg' style='width:100%;padding:5px' />
+- <img src='../assets/images/equipment-08.jpg' style='width:100%;padding:5px' />
 
 </div>
 

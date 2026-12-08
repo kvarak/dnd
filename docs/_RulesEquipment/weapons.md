@@ -149,8 +149,6 @@ Many weapons have special properties related to their use, as shown in the Weapo
 
  **Ammunition**. Drawing  ammunition from a quiver, case or other container is part of the attack, but requires ***two hands***.
 
- At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.
-
  If you use a weapon that has the ammunition property to make a melee attack, you treat the weapon as an improvised weapon. A sling must be loaded to deal any damage when used in this way.
 
  **Conceal**. You may make a Dexterity (Sleight of Hand) check contested by Wisdom (Perception), to conceal your weapon. As your Attack action, you may make one attack with the concealed weapon against a creature that has not yet acted in combat. This attack has advantage.

@@ -1002,7 +1002,7 @@ Gain one of the following features of your choice.
 
 <div class="columnstwo">
 
-- **Volley**. You can use your ***action*** to make a ranged attack against any number of creatures within 10 ft of a point you can see within your weapon's range. You must have ammunition for each target, and you make a separate attack roll for each target.
+- **Volley**. You can use your ***action*** to make a ranged attack against any number of creatures within 10 ft of a point you can see within your weapon's range. You make a separate attack and ammunition usage die roll for each target; if you run out of ammunition, you cannot make further attacks.
 
 - **Whirlwind Attack**. You can use your ***action*** to make a melee attack against any number of creatures adjacent to you, with a separate attack roll for each target.
 
@@ -1454,7 +1454,7 @@ If an Edge has prerequisites, you must meet them to learn it. You can learn the 
 
 	A seasoned bowyer knows that running out of arrows is often deadlier than any beast. You maintain a reserve of finely crafted ammunition, prepared for the moment it is needed most.
 
-	As an ***item action***, you can bring out this reserve. For the next 10 minutes, you don't need to track ammunition expended from attacks made with a bow. These arrows are hastily recovered materials, hidden caches, or pre-prepared shafts brought forth by your expertise, and they are destroyed after use and can't be recovered.
+	As an ***item action***, you can bring out this reserve. For the next 10 minutes, you don't need to roll ammunition usage dice for attacks made with a bow. These arrows are hastily recovered materials, hidden caches, or pre-prepared shafts brought forth by your expertise, and they are destroyed after use and can't be recovered.
 
 	Once you use this Edge, you can't do so again until you spend at least 1 hour replenishing your reserve of arrows. This replenishment can be done during a long rest.
 

@@ -924,7 +924,7 @@ You gain the ability to imbue magic into a weapon or armor. At the end of a long
 ### Channel: Artisan’s Blessing
 You can use your Channel Divinity feature to create simple items.
 
-You conduct an hour-long ritual that creates a nonmagical item that must include some metal: a weapon, a suit of armor, ten pieces of ammunition, a set of tools, or another metal object. The creation is completed at the end of the hour, coalescing in an unoccupied space of your choice on a surface within 5 ft of you.
+You conduct an hour-long ritual that creates a nonmagical item that must include some metal: a weapon, a suit of armor, a d8 ammunition die of a type of ammunition, a set of tools, or another metal object. The creation is completed at the end of the hour, coalescing in an unoccupied space of your choice on a surface within 5 ft of you.
 
 The item you create can be something that is worth no more than 100 gp. As part of this ritual, you must lay out metal, which can include coins, with a value equal to the creation. The metal irretrievably coalesces and transforms into the creation at the ritual’s end, magically forming even nonmetal parts of the creation.
 
