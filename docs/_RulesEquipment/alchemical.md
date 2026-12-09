@@ -7,11 +7,15 @@ layout: default
 
 Creating alchemical items requires alchemist’s supplies. Alchemists selling these items can usually be found in cities and larger towns.
 
-<img src='https://1.bp.blogspot.com/-O203XaPYvlo/VAvnLz3bo6I/AAAAAAAACXQ/8xv37bonmwQ/s1600/pharmacy_by_realnam-d6rvlo6.jpg' style='width:65%;padding:20px' />
+The details on how to craft alchemical items can be found on the <a href="../RulesCharacter/skills.html#skill-alchemy">Alchemy skill section</a>.
+
+## Alchemical Items List
 
 <div class="columnsthree">
 
--   <div class="block classTable frame" markdown="1">
+- <img src='../assets/images/alchemist-lab-equip.gif' style='width:100%;padding:20px' />
+
+-   <div class="block classTable fillClassTable frame" markdown="1">
 
     | Alchemical items | Cost |
     |:-----------------|:----:|
@@ -160,9 +164,6 @@ Creating alchemical items requires alchemist’s supplies. Alchemists selling th
 
     This coarse gray powder ignites and burns almost instantly if exposed to flame, significant friction, or even a simple force such as throwing it against a floor. Creatures within the 10-foot-radius burst are blinded for 1 round (Dexterity save DC 13 negates).
 
--   <img src='https://paizo.com/image/content/PathfinderRPG/PZO1115-AlchemistsCheatsheet.jpg' style='width:100%;padding:10px' />
-
-
 -   #### Ghost Essence
 
     Price: 100 gp, can be purchased in a <a href="a_index.html#internal-Flasks">flask</a>
@@ -240,7 +241,7 @@ Creating alchemical items requires alchemist’s supplies. Alchemists selling th
     Spellpower potions infuse your body with a sudden burst of magical power—but at the cost of some stamina. When you drink this potion, you may spend one hit die and regain one expended spell slot of your choosing—the better the quality of the potion, the higher the maximum spell slot level.  If you don't have any hit dice, you may instead gain a level of exhaustion.
 
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Quality | Max spell slots | Cost |
     |:--------|:----------------|:-----|
@@ -290,5 +291,7 @@ Creating alchemical items requires alchemist’s supplies. Alchemists selling th
     Price: 5 gp, can be purchased in a <a href="a_index.html#internal-Flasks">flask</a>
 
     When applied to a cloth and held over the nose and mouth, it forces the target to make a Constitution save (DC 13) or sleep for 1d4 hours. It can be thrown as a ranged improvised weapon, breaking on impact and causing those who fail the save (DC 13) to become drowsy and disoriented and suffer -2 to all actions for 1d4 rds.
+
+-   <img src='https://paizo.com/image/content/PathfinderRPG/PZO1115-AlchemistsCheatsheet.jpg' style='width:100%;padding:10px' />
 
 </div>

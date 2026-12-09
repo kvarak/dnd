@@ -30,11 +30,13 @@
   subheaders:
     - header: "Faith & Greater beings"
       folder: WorldFaith
+    - header: "Familiars"
+      folder: Familiars
 
 - header: "Resources"
   subheads: true
   subheaders:
-  - header: "Docs"
+  - header: "Roleplaying"
     folder: "Resources"
   - header: "Tools"
     folder: "ResourcesTools"
@@ -42,15 +44,9 @@
 - header: "Rules"
   subheads: true
   subheaders:
-  - header: "Index"
+  - header: "Overview"
     folder: "Rules"
   - header: "Character"
     folder: "RulesCharacter"
-  - header: "Combat"
-    folder: "RulesCombat"
-  - header: "Spells & Magic"
-    folder: "RulesMagic"
   - header: "Equipment"
     folder: "RulesEquipment"
-  - header: "Specific Rules"
-    folder: "RulesExtra"

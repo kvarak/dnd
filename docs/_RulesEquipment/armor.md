@@ -74,32 +74,3 @@ Placing a pavise (or picking it up from a placed position) requires an action. O
 
 **Tower Shield**. A tower shield is much larger and heavier than a standard shield, standing nearly as tall as the person who wields it.
 In addition to the normal benefit to your Armor Class, you gain a +2 bonus to Dexterity saving throws. You can also perform a special version of the Dodge action by hunkering down behind a tower shield. The benefit of this Dodge is not lost if you are incapacitated or if your speed is otherwise reduced to 0.
-
-
-## Armor rules
-This part collects the rules that affect armors.
-
-<div class="block classTable halfClassTable frame" markdown="1">
-
-##### Donning and Doffing armor
-| Category | Don | Doff |
-|:---------|:----|:-----|
-| Light Armor | 1 minute | 1 minute |
-| Medium Armor | 5 minutes | 1 minute |
-| Heavy Armor | 10 minutes | 5 minutes |
-| Shield | 1 action | 1 action |
-
-</div>
-
-### Getting Into and Out of Armor
-The time it takes to don or doff armor depends on the armor’s category.
-
-**Don**. This is the time it takes to put on armor. You benefit from the armor's AC only if you take the full time to don the suit of armor.
-
-**Doff**. This is the time it takes to take off armor. If you have help, reduce this time by half.
-
-### Sleeping in Armor
-Sleeping in light armor has no adverse effect on the wearer, but sleeping in medium or heavy armor makes it difficult to recover fully during a long rest.
-
-When you finish a long rest during which you slept in medium or heavy armor, you regain only one quarter of your hp. If you have any levels of exhaustion, the rest doesn’t reduce your exhaustion level.
-

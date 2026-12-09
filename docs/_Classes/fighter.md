@@ -314,7 +314,6 @@ Different fighters choose different approaches to perfecting their fighting prow
 
 - **<a href="#arbalestion">Arbalestion</a>** - Crossbows expert.
 - **<a href="#arcane-archer">Arcane Archer</a>** - A fighter combining archery with magic.
-- **<a href="#internal-Brute">Brute</a>** - The Brute's way of fighting is simple: Pick up the biggest, heaviest thing you can find, and squash your enemies with it.
 - **<a href="#bulwark">Bulwark</a>** - Bulwarks shine as defensive warriors.
 - **<a href="#champion">Champion</a>** - The Champion focuses on the development of raw physical power honed to deadly perfection.
 - **<a href="#daredevil">Daredevil</a>** - Your fighting style is memorable and displays the full range of your training.
@@ -1637,7 +1636,7 @@ Whenever you gain a level in a class that has the Fighting Style feature, you ca
     You gain a +2 bonus to attack rolls you make with ranged weapons.
 
 - #### Arctic Hunter
-    When you attack a creature that is in a difficult terrain, you can add 1d4 either to your attack or damage roll. 
+    When you attack a creature that is in a difficult terrain, you can add 1d4 either to your attack or damage roll.
 
     You have the advantage on saving throws imposed by terrains made out of snow or ice.
 
@@ -1664,7 +1663,7 @@ Whenever you gain a level in a class that has the Fighting Style feature, you ca
 
 - #### Coastal Hunter
     When you make an attack against a creature with a net, or when you make an attack against a creature suffering from the Restrained condition, you can add 1d4 either to your attack or damage roll.
-    
+
     As a ***bonus action***, you can make an attack with a trident or spear against a Restrained creature.
 
 - #### Defense

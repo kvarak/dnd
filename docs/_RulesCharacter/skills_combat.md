@@ -3,23 +3,23 @@ title: "Skills - combat"
 layout: skills
 ---
 
-# Skills
+# Combat skills
 Traits and skills that increase the efficacy and efficiency in combat. Whenever a skill refers to a save, the DC is calculated as 8 + your proficiency bonus + the attribute you use for the weapon.
 
-### When do I get combat skills?
+##### When do I get combat skills?
 You will get skill points to spend on combat skills mostly from you character choice.
 - Each class receives a set number of skills at 1st level.
 - When leveling up, classes get skill points to spend at different class levels. Some classes and archetypes may have class features that grant skills or skill points.
 - In addition, during character creation, you might gain access to one or more skills.
 
-### Spending skill points
+##### Spending skill points
 Unless otherwise noted, each skill costs 1 skill point. To buy a skill you must know the skill right above it in the “skill tree”. You can save skill points, and are allowed to spend them at a later time, after finishing a long rest.
 
-### Terms
+##### Terms
 - **Expertise**. You have advantage on checks using this skill.
 - **Melee**. Melee weapons are used to attack targets within 5 ft.
 
-### Skill list
+## Combat skill list
 <ul class="nav nav-tabs" id="skill-tabs" role="tablist">
   <li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#weapon"><h5>Weapon skills</h5></a></li>
   <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#armor"><h5>Armor skills</h5></a></li>

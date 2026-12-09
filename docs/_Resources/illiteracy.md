@@ -1,5 +1,5 @@
 ---
-title: Role-playing Illiteracy
+title: Illiteracy
 layout: default
 ---
 

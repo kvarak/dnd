@@ -8,22 +8,32 @@ layout: default
 ##### <a href="#internal-melee">Melee weapons</a>
 ##### <a href="#internal-meleeSpecial">Special melee weapons</a>
 ##### <a href="#internal-ranged">Ranged Weapons</a>
+##### <a href="#internal-ammunition">Ammunition</a>
+##### <a href="#internal-rangedAccessories">Ranged Accessories</a>
+##### <a href="#internal-knives">Knives</a>
 
-##### Weapon groups
-<a href="#internal-knives">Knives</a>
 </div>
-
 
 # Weapons
 Skill with a weapon allows you to add your proficiency bonus to the attack roll for any attack you make with that weapon.
 
-### Weapon Groups
+##### Weapon Groups
 Weapons are divided in groups. If you are not proficient with a whole category, e.g. martial weapons, you can be proficient in a weapon group, such as swords, maces or daggers. Weapons in a group are usually very similar, with a lot of common properties.
 
-### Weapon tables
+##### Weapon tables
 The tables in the following sections are divided in weapon categories, as well as classified as either melee or ranged. A melee weapon is used to attack a target within 5 feet of you, whereas a ranged weapon is used to attack a target at a distance.
 
 The different Weapon tables below shows categories, the damage they deal when they hit and any special properties they possess.
+
+<div class="columnsthree">
+
+- <img src='../assets/images/DNDWeapons1.png' style='width:100%;padding:5px' />
+
+- <img src='../assets/images/DNDWeapons2.png' style='width:100%;padding:5px' />
+
+- <img src='../assets/images/DNDWeapons3.png' style='width:100%;padding:5px' />
+
+</div>
 
 ## <a class="internal-link" name="internal-melee">Melee Weapons</a>
 
@@ -62,26 +72,24 @@ Many weapons have special properties related to their use. The table lists the p
 To use a property, a wielder must be proficient in its use. If a maneuver requires a creature to make a saving throw, the DC equals 8 + attacker’s proficiency bonus + the attacker’s ability modifier used for the attack.
 
 
- **Armor Piercer**. When you miss with the weapon, if the target is wearing heavy armor, roll a d4 and add that value to your attack roll.
+**Armor Piercer**. When you miss with the weapon, if the target is wearing heavy armor, roll a d4 and add that value to your attack roll.
 
- **Chained**. Weapons attached to a chain are able to be swung around a shield. Your attack rolls gain a +2 bonus against any target using a shield.
+**Chained**. Weapons attached to a chain are able to be swung around a shield. Your attack rolls gain a +2 bonus against any target using a shield.
 
- **Close Quarters Combat**. Attacking with this weapon from a prone position does not incur disadvantage. When you successfully escape a grapple, you can make a single weapon attack as a bonus action.
+**Close Quarters Combat**. Attacking with this weapon from a prone position does not incur disadvantage. When you successfully escape a grapple, you can make a single weapon attack as a bonus action.
 
- **Conceal**. As a bonus action you can make a Dexterity (Sleight of Hand) check, contested by Wisdom (Perception) to draw a concealed weapon. On a success you can make a single attack with the concealed weapon against a creature that has not yet acted in combat. This attack has advantage and scores a critical hit on a roll of 19 or 20.
+**Conceal**. As a bonus action you can make a Dexterity (Sleight of Hand) check, contested by Wisdom (Perception) to draw a concealed weapon. On a success you can make a single attack with the concealed weapon against a creature that has not yet acted in combat. This attack has advantage and scores a critical hit on a roll of 19 or 20.
 
-<img src='https://i.pinimg.com/originals/39/4b/b5/394bb5819d0f6c79b96ba952fc4011c2.jpg' style='float:left;width:55%;padding:20px' />
+**Finesse**. When making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.
 
- **Finesse**. When making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.
+**Shove**. Using the haft, you shove up to two adjacent opponents in place of a weapon attack. Both targets must be within 5 feet from you and each other. Each creature must make a Strength saving throw. On a failure, a creature is pushed 5 feet away from you.
 
- **Shove**. Using the haft, you shove up to two adjacent opponents in place of a weapon attack. Both targets must be within 5 feet from you and each other. Each creature must make a Strength saving throw. On a failure, a creature is pushed 5 feet away from you.
-
- **Slam**. When an attack roll with this weapon exceeds the target's AC by 10 or more, or on a critical hit (in addition to its normal effect), the bludgeon hits with a singularly bone-shaking blow. If it rolls a d20 before the end of its next turn, it makes the roll with disadvantage and this effect ends.
+**Slam**. When an attack roll with this weapon exceeds the target's AC by 10 or more, or on a critical hit (in addition to its normal effect), the bludgeon hits with a singularly bone-shaking blow. If it rolls a d20 before the end of its next turn, it makes the roll with disadvantage and this effect ends.
 
 
- **Thrown**. If a weapon has the thrown property, you can throw the weapon to make a ranged attack. You use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. Unless otherwise noted, the attack has a normal range of 20 feet, and a maximum range of 60 feet. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can’t attack a target beyond the weapon’s long range.
+**Thrown**. If a weapon has the thrown property, you can throw the weapon to make a ranged attack. You use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. Unless otherwise noted, the attack has a normal range of 20 feet, and a maximum range of 60 feet. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can’t attack a target beyond the weapon’s long range.
 
- **Versatile**. This weapon can be used with two hands if the haft is long enough. When dealing damage while wielding the weapon in two hands, increase the damage die one size.
+**Versatile**. This weapon can be used with two hands if the haft is long enough. When dealing damage while wielding the weapon in two hands, increase the damage die one size.
 
 ## <a class="internal-link" name="internal-meleeSpecial">Special Melee Weapons</a>
 
@@ -147,26 +155,24 @@ Some weapons do not follow the generic patterns of damage, or have unusual rules
 ### Ranged Weapon Properties
 Many weapons have special properties related to their use, as shown in the Weapons table.
 
- **Ammunition**. Drawing  ammunition from a quiver, case or other container is part of the attack, but requires ***two hands***.
+**Ammunition**. Drawing  ammunition from a quiver, case or other container is part of the attack, but requires ***two hands***.
 
- At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.
+If you use a weapon that has the ammunition property to make a melee attack, you treat the weapon as an improvised weapon. A sling must be loaded to deal any damage when used in this way.
 
- If you use a weapon that has the ammunition property to make a melee attack, you treat the weapon as an improvised weapon. A sling must be loaded to deal any damage when used in this way.
+**Conceal**. You may make a Dexterity (Sleight of Hand) check contested by Wisdom (Perception), to conceal your weapon. As your Attack action, you may make one attack with the concealed weapon against a creature that has not yet acted in combat. This attack has advantage.
 
- **Conceal**. You may make a Dexterity (Sleight of Hand) check contested by Wisdom (Perception), to conceal your weapon. As your Attack action, you may make one attack with the concealed weapon against a creature that has not yet acted in combat. This attack has advantage.
+**Heavy**. Small creatures have disadvantage on Attack rolls with heavy weapons. Its size and bulk make it too large for a Small creature to use effectively.
 
- **Heavy**. Small creatures have disadvantage on Attack rolls with heavy weapons. Its size and bulk make it too large for a Small creature to use effectively.
+**Loading**. This weapon takes time to load. You must spend one of your attacks, or a bonus action, to load it.
 
- **Loading**. This weapon takes time to load. You must spend one of your attacks, or a bonus action, to load it.
-
- **Range**. A weapon that can be used to make a ranged attack has a range shown as two numbers. The first is the weapon's normal range in feet, and the second indicates the weapon's maximum range. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can’t attack a target beyond the weapon's long range.
+**Range**. A weapon that can be used to make a ranged attack has a range shown as two numbers. The first is the weapon's normal range in feet, and the second indicates the weapon's maximum range. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can’t attack a target beyond the weapon's long range.
 
 
- **Special: Net**. A Large or smaller creature hit by a net is restrained until it is freed. A net has no effect on creatures that are formless. A creature can use its action to make a DC 10 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make.
+**Special: Net**. A Large or smaller creature hit by a net is restrained until it is freed. A net has no effect on creatures that are formless. A creature can use its action to make a DC 10 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make.
 
- **Special: Composite Longbow**. The composite bow’s unique construction gives it an incredibly heavy draw, making it usable only by the strongest archers. Characters with a Strength score of 14 or lower have disadvantage on attacks made with a composite bow.
+**Special: Composite Longbow**. The composite bow’s unique construction gives it an incredibly heavy draw, making it usable only by the strongest archers. Characters with a Strength score of 14 or lower have disadvantage on attacks made with a composite bow.
 
- When you make an attack with a composite bow, you may take a penalty on your attack roll equal to your Strength modifier. This penalty must be applied before the roll is made. If the attack hits, it deals additional damage equal to your Strength modifier.
+When you make an attack with a composite bow, you may take a penalty on your attack roll equal to your Strength modifier. This penalty must be applied before the roll is made. If the attack hits, it deals additional damage equal to your Strength modifier.
 
 
 <div class="block classTable halfClassTable frame" markdown="1">
@@ -199,44 +205,48 @@ Many weapons have special properties related to their use, as shown in the Weapo
 
 </div>
 
- **Arrow, Blinding**. Arrow with a small clay head containing a reactive chemical. On a hit, it releases a bright flash, blinding the target until the start of your next turn if it fails a DC10 Dexterity save. Deals bludgeoning damage, one die smaller than an ordinary arrow.
+### <a class="internal-link" name="internal-ammunition">Ammunition</a>
 
- **Arrow, Blunt**. These arrows have wooden tips specially crafted to deal subdual and bludgeoning damage instead of normal damage.
+**Arrow, Blinding**. Arrow with a small clay head containing a reactive chemical. On a hit, it releases a bright flash, blinding the target until the start of your next turn if it fails a DC10 Dexterity save. Deals bludgeoning damage, one die smaller than an ordinary arrow.
 
- **Arrow, Fire**. Open "cage" with flammable material included. Must be ignited before fired to take effect. Deals normal damage, but half is fire damage and ignites non-worn, non-carried flammable materials.
+**Arrow, Blunt**. These arrows have wooden tips specially crafted to deal subdual and bludgeoning damage instead of normal damage.
 
- **Arrow, Frog-crotch**. The head of this arrow forms a razor-sharp crescent, points facing forward, theoretically allowing the archer to cut ropes from a distance. Targeting a rope is a difficult shot; apply disadvantage to the attack roll unless made within 10 feet.
+**Arrow, Fire**. Open "cage" with flammable material included. Must be ignited before fired to take effect. Deals normal damage, but half is fire damage and ignites non-worn, non-carried flammable materials.
 
- **Arrow, Signal** This arrow is specially designed to emulate a bird’s call when fired. Elven fletchers craft the arrows to make calls that will be recognized as signals by the elves of the community. For example, a hawk’s cry might signal an attack, and an owl’s screech might signal a stealthy advance. A successful Wisdom (Nature) check at DC 15 determines whether the sound comes from a bird or another source. The intricate carving on the arrow shafts makes them clumsy in flight, imposing a disadvantage on attack rolls.
+**Arrow, Frog-crotch**. The head of this arrow forms a razor-sharp crescent, points facing forward, theoretically allowing the archer to cut ropes from a distance. Targeting a rope is a difficult shot; apply disadvantage to the attack roll unless made within 10 feet.
+
+**Arrow, Signal** This arrow is specially designed to emulate a bird’s call when fired. Elven fletchers craft the arrows to make calls that will be recognized as signals by the elves of the community. For example, a hawk’s cry might signal an attack, and an owl’s screech might signal a stealthy advance. A successful Wisdom (Nature) check at DC 15 determines whether the sound comes from a bird or another source. The intricate carving on the arrow shafts makes them clumsy in flight, imposing a disadvantage on attack rolls.
 
 
- **Arrow, Smoking**. Arrow with a small clay head containing a reactive chemical. On a hit, it releases smoke in a 10ft sphere, heavily obscuring vision in that area. The smoke lasts for 10 rounds, unless removed by a strong wind.  Deals bludgeoning damage, one die smaller than an ordinary arrow.
+**Arrow, Smoking**. Arrow with a small clay head containing a reactive chemical. On a hit, it releases smoke in a 10ft sphere, heavily obscuring vision in that area. The smoke lasts for 10 rounds, unless removed by a strong wind.  Deals bludgeoning damage, one die smaller than an ordinary arrow.
 
- **Bullet, Acid**. These hollow glass sling bullets are filled with acid. When they strike a target, they immediately shatter, dealing 1d4 points of acid damage in addition to the normal damage from the sling bullet. To hold sufficient acid, these bullets must be larger than normal. The increased size makes the bullets awkward and unwieldy to launch, imposing a –2 penalty on the attack roll.
+**Bullet, Acid**. These hollow glass sling bullets are filled with acid. When they strike a target, they immediately shatter, dealing 1d4 points of acid damage in addition to the normal damage from the sling bullet. To hold sufficient acid, these bullets must be larger than normal. The increased size makes the bullets awkward and unwieldy to launch, imposing a –2 penalty on the attack roll.
 
- **Bullet, Flame**. These hollow glass sling bullets are filled with alchemist’s fire. When they strike a target, they immediately shatter and the alchemist’s fire ignites, dealing 1d4 points of fire damage in addition to the normal damage from the sling bullet. To hold sufficient alchemist’s fire, these bullets must be larger than normal, imposing a –2 penalty on the attack roll.
+**Bullet, Flame**. These hollow glass sling bullets are filled with alchemist’s fire. When they strike a target, they immediately shatter and the alchemist’s fire ignites, dealing 1d4 points of fire damage in addition to the normal damage from the sling bullet. To hold sufficient alchemist’s fire, these bullets must be larger than normal, imposing a –2 penalty on the attack roll.
 
- **Bullet, Priest’s**. These hollow glass bullets are filled with holy water. When they strike a target, they immediately shatter, dousing the target with holy water. Undead and fiends take 2d4 points of damage from the holy water in addition to the normal damage from the sling bullet. To hold sufficient holy water, these bullets must be larger than normal, imposing a –2 penalty on the attack roll.
+**Bullet, Priest’s**. These hollow glass bullets are filled with holy water. When they strike a target, they immediately shatter, dousing the target with holy water. Undead and fiends take 2d4 points of damage from the holy water in addition to the normal damage from the sling bullet. To hold sufficient holy water, these bullets must be larger than normal, imposing a –2 penalty on the attack roll.
 
- **Quiver**. A quiver can hold up to 20 arrows.
+### <a class="internal-link" name="internal-rangedAccessories">Ranged Accessories</a>
 
- **Quiver, Aquatic**. This is not so much a quiver as a back-mounted bandoleer, intended to hold arrows in place during the tumbling and turning that is common underwater. A normal open quiver is extremely likely to spill arrows during even casual manoeuvring. Holds up to 20 arrows.
+**Quiver**. A quiver can hold up to 20 arrows.
 
- **Vest, Knife**	This specially designed vest is worn over other clothing and can comfortably hold up to ten daggers across the chest, and is particularly handy for knife-throwers. Each time you make a ranged attack, drawing the weapon from the knife vest is part of the attack.
+**Quiver, Aquatic**. This is not so much a quiver as a back-mounted bandoleer, intended to hold arrows in place during the tumbling and turning that is common underwater. A normal open quiver is extremely likely to spill arrows during even casual manoeuvring. Holds up to 20 arrows.
+
+**Vest, Knife**	This specially designed vest is worn over other clothing and can comfortably hold up to ten daggers across the chest, and is particularly handy for knife-throwers. Each time you make a ranged attack, drawing the weapon from the knife vest is part of the attack.
 
 
 ## <a class="internal-link" name="internal-knives">Knives</a>
 
 <div class="block classTable halfClassTable frame" markdown="1">
 
-### Basic knives table
+#### Basic knives table
 | Name | Type | Damage | Price  | Weight | Properties |
 |:-----|:-----|:-------|:-----:|:------:|:-----------|
 | Dagger | Simple light | 1d4 piercing | 2&nbsp;gp | 1 lbs | Close quarters combat,<br/>conceal, finesse, thrown |
 | Knife | Simple light | 1d4 piercing<br/>or slashing | 2 gp | 1 lbs |  Close quarters combat,<br/>conceal, finesse, thrown |
 
 
-### Special knives table
+#### Special knives table
 | Name | Type | Damage | Price  | Weight | Properties |
 |:-----|:-----|:-------|:-----:|:------:|:-----------|
 | Blade boot | Martial light | 1d4 piercing | 15 gp | 1 lbs | Close quarters combat,<br/>conceal, finesse |
@@ -261,14 +271,12 @@ Knives are ***simple light*** weapons that deal 1d4 damage, either piercing or s
 
  **Thrown**. You can throw a knife to make a ranged attack, dealing piercing damage. You use the same ability modifier for attack and damage that you would use for a melee attack. Unless otherwise noted, the attack has a normal range of 20 ft, and a maximum range of 60 ft. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can’t attack a target beyond the weapon’s long range.
 
-<img src='https://68.media.tumblr.com/2ffe3488eecd9608f71e31c1e85bf574/tumblr_n1jg06oK371tu8a0wo1_400.png' style='float:right;width:35%;padding:20px' />
-
 ### Special Knives
 Some weapons in this group do not have the generic properties, or have unusual rules governing their use.
 
  **Blade boot**. Come with a spring-mounted knife that pops out when triggered with the right combination of toe presses. You can use a blade boot as an off-hand weapon. Releasing the knife is an ***item action***; rearming it takes a ***full round***. When the blade is extended, you treat normal terrain as difficult.
 
- <img src='https://mcishop.azureedge.net/mciassets/w_6_0031887_larp-bloody-meat-hook_550.png' style='width:100px;float:left;padding:20px' />
+ <img src='https://mcishop.azureedge.net/mciassets/w_6_0031887_larp-bloody-meat-hook_550.png' style='width:100px;float:right;padding:20px' />
 
  **Hook**. Mostly used if you have lost a hand, but this also includes tools like the meat hook and similar. If it is a prosthesis, it cannot be disarmed.
 

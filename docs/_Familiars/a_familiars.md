@@ -3,107 +3,42 @@ title: "Familiars"
 layout: default
 ---
 
-<div class="columnssix narrowcolumns">
-
-- ##### <a href="#internal-Spells">Spells</a>
-  <a href="#internal-AnimateFamiliar">Animate Familiar</a><br/>
-  <a href="#internal-CallFamiliar">Call Familiar</a><br/>
-  <a href="#internal-FindFamiliar">Find Familiar</a><br/>
-  <a href="#internal-ImbueObject">Imbue Object</a><br/>
-  <a href="#internal-ShapeElement">Shape Element</a>
-
-- ##### <a href="#internal-personality">Familiar personality</a>
-
-- ##### <a href="#internal-list">The list of familiars</a>
-- <a href="#internal-almiraj">Almiraj</a>
-- <a href="#internal-amethystWyrmling">Amethyst Wyrmling</a>
-- <a href="#internal-bat">Bat</a>
-- <a href="#internal-cat">Cat</a>
-- <a href="#internal-clockworkMouse">Clockwork Mouse</a>
-- <a href="#internal-crab">Crab</a>
-- <a href="#internal-craniumRat">Cranium Rat</a>
-- <a href="#internal-crawlingClaw">Crawling Claw</a>
-- <a href="#internal-donkey">Donkey</a>
-- <a href="#internal-emeraldWyrmling">Emerald Wyrmling</a>
-- <a href="#internal-flyingBook">Flying Book</a>
-- <a href="#internal-fox">Fox</a>
-- <a href="#internal-frog">Frog</a>
-- <a href="#internal-giantRoach">Giant Roach</a>
-- <a href="#internal-goreCrow">Gore Crow</a>
-- <a href="#internal-hawk">Hawk</a>
-- <a href="#internal-lanternBeetle">Lantern beetle</a>
-- <a href="#internal-lizard">Lizard</a>
-- <a href="#internal-mechanicalWyrmling">Mechanical Wyrmling</a>
-- <a href="#internal-mimic">Mimic</a>
-- <a href="#internal-moteEarth">Mote of Earth</a>
-- <a href="#internal-moteFire">Mote of Fire</a>
-- <a href="#internal-moteLight">Mote of Light</a>
-- <a href="#internal-moteWater">Mote of Water</a>
-- <a href="#internal-octopus">Octopus</a>
-- <a href="#internal-oracularChicken">Oracular Chicken</a>
-- <a href="#internal-owl">Owl</a>
-- <a href="#internal-poisonousSnake">Poisonous snake</a>
-- <a href="#internal-quipper">Quipper</a>
-- <a href="#internal-ragDoll">Rag Doll</a>
-- <a href="#internal-rat">Rat</a>
-- <a href="#internal-raven">Raven</a>
-- <a href="#internal-seaHorse">Sea horse</a>
-- <a href="#internal-skullServant">Skull Servant</a>
-- <a href="#internal-spider">Spider</a>
-- <a href="#internal-squirrel">Squirrel</a>
-- <a href="#internal-spidercat">Spidercat</a>
-- <a href="#internal-shadowRat">Shadow Rat</a>
-- <a href="#internal-tinSoldier">Tin Soldier</a>
-- <a href="#internal-tressym">Tressym</a>
-- <a href="#internal-weasel">Weasel</a>
-- <a href="#internal-wingedPiglet">Winged Piglet</a>
-- <a href="#internal-wingedMonkey">Winged Monkey</a>
-- <a href="#internal-yarnGolem">Yarn Golem</a>
-
-</div>
-
-<hr>
-
 # Get familiar with familiars
 The most common way to get a familiar is by casting the *find familiar* spell, but ther are other spells that grants the service of a familiar. Some are described below, as well as the creatures that can be summoned as familiars for each variant.
 
-## <a class="internal-link" name="internal-Spells">Spells</a>
+##### <a class="internal-link" name="internal-Spells">Spells</a>
 Each spell lists which forms the familiar can take, with links to their stats. If you have access to one of these spells when you start play with a new character, you may start with a familiar already summoned.
 
-**Animate familiar**. This variant creates an undead familiar.
+The following is common to all familiar summoning spells unless stated otherwise:
 
-**Find familiar**. The spell most commonly used. It summons a spirit that takes the form of an animal.
+<div class="columnstwo">
 
-**Imbue object**. This variant also summons a spirit, but it instead of taking the form of an animal, it inhabits an object that you have prepared.
+- ✦ Casting Time: 1 hour
 
-The following is common to all familiar summoning spells:
+- ✦ Components: V, S, M (10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)
 
-<div class="columns">
+- ✦ Duration: Instantaneous
 
-* Your familiar acts independently of you, but it always obeys your commands. In combat, it rolls its own initiative and acts on its own turn. A familiar can’t attack, but it can take other actions as normal.
+- ✦ Your familiar acts independently of you, but it always obeys your commands. In combat, it rolls its own initiative and acts on its own turn. A familiar can't attack, but it can take other actions as normal.
 
-* While your familiar is within 100 feet, you can communicate with it telepathically. Additionally, as an ***action***, you can see through your familiar’s eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses that the familiar has. During this time, you are deaf and blind with regard to your own senses.
+- ✦ While your familiar is within 100 feet, you can communicate with it telepathically. Additionally, as an ***action***, you can see through your familiar's eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses that the familiar has. During this time, you are deaf and blind with regard to your own senses.
 
-* You can’t have more than one familiar at a time. If you cast any familiar summoning spell while you already have a familiar, your previous familiar is dismissed permanently.
+- ✦ You can't have more than one familiar at a time. If you cast any familiar summoning spell while you already have a familiar, your previous familiar is dismissed permanently.
 
-* When you cast a spell with a range of touch, your familiar can deliver the spell as if it had cast the spell. Your familiar must be within 100 feet of you, and must use its ***reaction*** to deliver the spell when you cast it. If the spell requires an attack roll, you use your attack modifier for the roll.
+- ✦ When you cast a spell with a range of touch, your familiar can deliver the spell as if it had cast the spell. Your familiar must be within 100 feet of you, and must use its ***reaction*** to deliver the spell when you cast it. If the spell requires an attack roll, you use your attack modifier for the roll.
 
 </div>
 
 <hr>
 
-<div class="columnstwo">
+<div class="columnsthree">
 
 -   <div class="spell multispell">
 
     ### <a class="internal-link" name="internal-AnimateFamiliar">Animate Familiar</a>
     *1st-level necromancy (ritual)*
 
-    **Casting Time:**   1 hour<br/>
-    **Components:**		  V, S, M (10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)<br/>
-    **Duration:** 		  Instantaneous
-
-    You raise the corpse of a tiny animal to become your familiar, a severed hand to create a <a href="#internal-crawlingClaw">crawling claw</a> or a skull to create a <a href="#internal-skullServant">skull servant</a>. It has the statistics of the corpse’s living form, but its type becomes undead, and its appearance is zombified, mummified, or skeletal depending on the state of the corpse you used to fashion it. In addition it gains the following feature:
+    You raise the corpse of a tiny animal to become your familiar, a severed hand to create a <a href="#internal-crawlingClaw">crawling claw</a> or a skull to create a <a href="#internal-skullServant">skull servant</a>. It has the statistics of the corpse's living form, but its type becomes undead, and its appearance is zombified, mummified, or skeletal depending on the state of the corpse you used to fashion it. In addition it gains the following feature:
 
     ***Undead Fortitude.*** If damage reduces the familiar to 0 Hit Points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the familiar drops to 1 hit point instead.
 
@@ -118,9 +53,7 @@ The following is common to all familiar summoning spells:
     ### <a class="internal-link" name="internal-CallFamiliar">Call Familiar</a>
     *1st-level conjuration (ritual)*
 
-    **Casting Time:**   1 hour<br/>
-    **Components:**		  V, S, M (50 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)<br/>
-    **Duration:** 		  Instantaneous
+    **Components:** V, S, M (50 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)
 
     This spell calls out a summons to the natural creatures in the area. After the next long rest, a willing creature will have answered your call, submitting to be your familiar. This creature has a higher intelligence than other of its kind, and it is here by its own will, instead of being magically coerced, as with other familiar summoning spells.
 
@@ -158,16 +91,12 @@ The following is common to all familiar summoning spells:
     ### <a class="internal-link" name="internal-FindFamiliar">Find Familiar</a>
     *1st-level conjuration (ritual)*
 
-    **Casting Time:**   1 hour<br/>
-    **Components:**		  V, S, M (10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)<br/>
-    **Duration:** 		  Instantaneous
-
     You gain the service of a familiar, a spirit that takes an animal form of your choice from the following:
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fill frame" markdown="1">
 
     |  |  |  |  |
-    |:-|:-|:-|:-|
+    |:-:|:-:|:-:|:-:|
     | <a href="#internal-bat">Bat</a> | <a href="#internal-cat">Cat</a> | <a href="#internal-crab">Crab</a> | <a href="#internal-frog">Frog/toad</a> |
     | <a href="#internal-hawk">Hawk</a> | <a href="#internal-lizard">Lizard</a> | <a href="#internal-octopus">Octopus</a> |<a href="#internal-owl">Owl</a>
     | <a href="#internal-snake">Poisonous snake</a> | <a href="#internal-quipper">Quipper</a> | <a href="#internal-rat">Rat</a> | <a href="#internal-raven">Raven</a> |
@@ -185,10 +114,6 @@ The following is common to all familiar summoning spells:
 
     ### <a class="internal-link" name="internal-ImbueObject">Imbue Object</a>
     *1st-level conjuration (ritual)*
-
-    **Casting Time:**   1 hour
-    **Components:**		  V, S, M (10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)
-    **Duration:** 		  Instantaneous
 
     You gain the service of a familiar spirit which enters an object that you have prepared as a part of the ritual. After the completed ritual, the spirit is bound to the object and animates it, allowing it to move as described in the creature statistics. The following object are suitable for animation:
 
@@ -225,10 +150,6 @@ The following is common to all familiar summoning spells:
 
     ### <a class="internal-link" name="internal-ShapeElement">Shape Element</a>
     *1st-level conjuration (ritual)*
-
-    **Casting Time:**   1 hour
-    **Components:**		  V, S, M (10 gp worth of incense and pigments used to draw runes)
-    **Duration:** 		  Instantaneous
 
     You draw an elemental spirit into this world to serve you as a familiar. You must have a small amount of its native element which it can inhabit when arriving on this plane at the end of the ritual.
 
@@ -281,17 +202,17 @@ A familiar is an individual, and as such has a personality. When summoning your 
   | 17 | A female familiar with the personality of a 5-year-old human girl.
   | 18 | A male familiar with the personality of a 5-year-old human boy.
   | 19 | A familiar who talks in a stereotypical hero/superman voice, sounding off about justice and smiting evil anytime they get a chance.
-  | 20 | A familiar that’s a little depressed, will do as you tell it but sigh heavily and express a sort of resigned dissatisfaction towards the dangers it faces. (Think Eeyore)
+  | 20 | A familiar that's a little depressed, will do as you tell it but sigh heavily and express a sort of resigned dissatisfaction towards the dangers it faces. (Think Eeyore)
   | 21 | A familiar that lacks common sense.
 
 - | d34 | Trait |
   |:---:|:------|
   | 22 | A familiar that pretty much just does nothing and stays silent until it is given instructions by it's wizard. When given instructions, it shouts "OKAY!" before doing the task in the most vigorous way possible. (For example, if it was told to break a window, it would yell "OKAY!" before jumping out the window, full-body-slamming the window into small shards.)
-  | 23 | Resentful of its position. "I might be a servant, but I don’t like it, and will complain when given orders."
+  | 23 | Resentful of its position. "I might be a servant, but I don't like it, and will complain when given orders."
   | 24 | Bumptious. A self-aggrandizing know-it-all.
   | 25 | Gluttonous. Always hungry.
-  | 26 | Spiteful. Delights in cruelty and malice, and loves to laugh at others’ failures.
-  | 27 | Jealous. Likes to be the center of its master’s attention, and responds poorly to anyone competing for it.
+  | 26 | Spiteful. Delights in cruelty and malice, and loves to laugh at others' failures.
+  | 27 | Jealous. Likes to be the center of its master's attention, and responds poorly to anyone competing for it.
   | 28 | "I may be a servant now, but someday I will master my own destiny– and maybe yours, too."
   | 29 | "To serve is my reason for existence."
   | 30 | Chaotic. Only wants to watch the world burn, and takes every opportunity to cause mischief.
@@ -394,7 +315,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  ***Innate Spellcasting.*** The wyrmling’s can innately cast a number of spells, requiring no material components:<br/>
+  ***Innate Spellcasting.*** The wyrmling's can innately cast a number of spells, requiring no material components:<br/>
   At will: *mage hand*<br/>
   1/day: *shield*
 
@@ -573,7 +494,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   *- Jon le Gearré - Tinker Gnome Spymaster.*
 
-  These sneaky scoundrels are perfect for the spymaster that doesn’t enjoy getting their hands dirty, which I believe is all of them. Perfected by Tinker Gnomes over the years, the clockwork mice are often disguised to look like ordinary mice and sent to lock or unlock doors, chests, and other things. Either to eavesdrop or obtain small items such as keys, signet rings, letters or gemstones.
+  These sneaky scoundrels are perfect for the spymaster that doesn't enjoy getting their hands dirty, which I believe is all of them. Perfected by Tinker Gnomes over the years, the clockwork mice are often disguised to look like ordinary mice and sent to lock or unlock doors, chests, and other things. Either to eavesdrop or obtain small items such as keys, signet rings, letters or gemstones.
 
   ***Automated Agent.*** Clockwork mice are loyal to their creators, able to follow reasonably complicated orders and adept enough to carry out those orders with a reasonable success rate; although clockwork mice are often caught and destroyed by hawks and cats, much to the predator's disappointment.
 
@@ -751,7 +672,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   **Armor Class**   10<br/>
   **Hit Points** 	  11 (2d8 + 2)<br/>
-  **Speed** 			  10 ft, fly 60 ft
+  **Speed** 			  40 ft
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -821,7 +742,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  ***Innate Spellcasting.*** The wyrmling’s can innately cast a number of spells, requiring no material components:<br/>
+  ***Innate Spellcasting.*** The wyrmling's can innately cast a number of spells, requiring no material components:<br/>
   At will: *prestidigitation*<br/>
   1/day: *fog cloud*
 
@@ -904,7 +825,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  Foxes are renowned as clever animals, able to avoid the hunter’s hounds which seek them for their valuable furs. They are most active at night, but they can also be seen by day. Their tails are always tipped white, while their legs, feet, and tips of the ear are always black. The rest of their coat, however, is varied in color: Most commonly red, silver and platinum foxes are also known.
+  Foxes are renowned as clever animals, able to avoid the hunter's hounds which seek them for their valuable furs. They are most active at night, but they can also be seen by day. Their tails are always tipped white, while their legs, feet, and tips of the ear are always black. The rest of their coat, however, is varied in color: Most commonly red, silver and platinum foxes are also known.
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1058,7 +979,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   Gore crows are birds whose corpses have been granted a twisted mimicry of life, often protecting the skies above territories claimed by necromancers.
 
-  The resurrection process used when creating gore crows darkens the feathers of any bird affected. This gives the creature it’s characteristic crow-like appearance, in reality a gore crow can be any breed of bird.
+  The resurrection process used when creating gore crows darkens the feathers of any bird affected. This gives the creature it's characteristic crow-like appearance, in reality a gore crow can be any breed of bird.
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1161,7 +1082,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   The lantern beetle looks like a big firefly. They normally live in the Underdark and feast primarily on the fungus that grows in the darkest caverns.
 
-  The glow of the lantern beetle’s abdomen is from the digestion of bioluminescent fungus, which reacts with the beetle’s gut to make the glow. They are often trained by denizens of the Underdark as mobile light sources.
+  The glow of the lantern beetle's abdomen is from the digestion of bioluminescent fungus, which reacts with the beetle's gut to make the glow. They are often trained by denizens of the Underdark as mobile light sources.
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1379,7 +1300,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  **Damage Resistances** 		  piercing and slashing from nonmagical weapons that aren’t adamantine<br/>
+  **Damage Resistances** 		  piercing and slashing from nonmagical weapons that aren't adamantine<br/>
   **Damage Immunities** 		  poison<br/>
   **Condition Immunities**	  exhaustion, paralyzed, petrified, poisoned<br/>
   **Senses** 								  darkvision 60 ft, tremorsense 30 ft<br/>
@@ -1506,7 +1427,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  ***Illumination.*** The mote sheds bright light in a 10-foot radius and dim light for an additional 20 feet. As a ***bonus action***, the mote can intensity the light to up to 20 foot radius (shedding dim light for an additional 40 feet), or dim the light to only shed dim light in a 5 foot radius. The mote’s light is overpowered by the darkness spell.
+  ***Illumination.*** The mote sheds bright light in a 10-foot radius and dim light for an additional 20 feet. As a ***bonus action***, the mote can intensity the light to up to 20 foot radius (shedding dim light for an additional 40 feet), or dim the light to only shed dim light in a 5 foot radius. The mote's light is overpowered by the darkness spell.
 
   ***Luminescent Form.*** The mote can move through a space as narrow as 1 inch wide without squeezing.
 
@@ -1566,7 +1487,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   ***Freeze.*** If the elemental takes 5 or more points of cold damage during a single turn, it partially freezes; its speeds are halved until the end of its next turn, and it loses its resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons for the same duration.
 
-  ***Water Form.*** The elemental can enter a hostile creature’s space and stop there. It can move through a space as narrow as 1 inch wide without squeezing. It can’t have its speed reduced or be forced to move without using its movement, action, or reaction, except by its Freeze trait.
+  ***Water Form.*** The elemental can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing. It can't have its speed reduced or be forced to move without using its movement, action, or reaction, except by its Freeze trait.
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -2211,7 +2132,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   Shadow rats are undead rats that can blend effortlessly into shadows and even reduce their physical form to shadows for a limited time.
 
-  This creature appears as a rat with rotting flesh, torn and matted fur, and blazing red eyes. Its semitranslucent skin reveals the rat’s discolored bones and muscles.
+  This creature appears as a rat with rotting flesh, torn and matted fur, and blazing red eyes. Its semitranslucent skin reveals the rat's discolored bones and muscles.
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -2241,7 +2162,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  ***Cadaver Fever.*** At the end of a battle, anyone who was bitten by a shadow rat must make a DC 9 Constitution saving throw against disease. Failure indicates the character is infected with cadaver fever. An infected character gains one level of exhaustion immediately and must repeat the saving throw at the end of every long rest. Each failed saving throw adds one more level of exhaustion; a successful saving throw at the end of a long rest means only that the character’s condition doesn’t worsen. The character recovers fully when he or she makes successful saving throws at the ends of two consecutive long rests or when lesser restoration or comparable magic is used on the character.
+  ***Cadaver Fever.*** At the end of a battle, anyone who was bitten by a shadow rat must make a DC 9 Constitution saving throw against disease. Failure indicates the character is infected with cadaver fever. An infected character gains one level of exhaustion immediately and must repeat the saving throw at the end of every long rest. Each failed saving throw adds one more level of exhaustion; a successful saving throw at the end of a long rest means only that the character's condition doesn't worsen. The character recovers fully when he or she makes successful saving throws at the ends of two consecutive long rests or when lesser restoration or comparable magic is used on the character.
 
   ***Shadow Blend.*** A shadow rat becomes invisible when it moves into darkness, dim light, or any other space where it is heavily obscured.
 
