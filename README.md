@@ -1,5 +1,17 @@
 
 <div class="container">
+
+
+<div class="row">
+
+## The world of Varlyn
+
+Welcome to Varlyn - a D&D compendium filled with custom classes, reworked abilities, folk, deities, spells and our campaign material. None of it is official. It’s homebrew made for our own tables, tested through play but continuously evolving and it won’t be the right fit for every group.
+
+If something here sparks an idea, use it. Change it. Fold it into your own campaign. No permission needed, and no claim that our way is the right way. Take what works, leave the rest and enjoy your game.
+
+</div> <!-- row -->
+
 <div class="row">
 <div class="col-12 col-md-6">
 

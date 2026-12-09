@@ -3,7 +3,7 @@ title: Poisons
 layout: default
 ---
 
-<img src='../assets/images/poisons.png' style='float:right;width:30%;padding:10px' />
+<img src='../assets/images/poison.jpeg' style='display:float;float:right;padding:10px' alt='https://www.nexusmods.com/kingdomcomedeliverance/mods/1733' />
 
 <div class='toc'>
 
@@ -20,24 +20,23 @@ layout: default
 
 Given their insidious and deadly nature, creating, possessing and using poisons is highly illegal in most societies but is a still a favorite tool among assassins, drow, and other evil creatures. Illegality does not stop the existence of poisons, but it forces the prices up, making it very expensive. A black-market dealer or unscrupulous apothecary might keep a hidden stash and characters with criminal contacts might be able to acquire poison. Other characters might have to make extensive inquiries and pay bribes before they track down the poison they seek.
 
-### Creating Poisons
+##### Creating Poisons
 
 During downtime between adventures a character can use the *Alchemy - Prepare poisons* or *Herbalism - Prepare poisons* skills to create poisons. Not all poison ingredients are available for purchase, and tracking down certain ingredients might form the basis of an entire adventure.
 
-### Poisoner’s Kit
+##### Poisoner’s Kit
 A poisoner’s kit is a favored resource for thieves, assassins, and others who engage in skulduggery. It includes glass vials, a mortar and pestle, chemicals, and a glass stirring rod. The kit allows you to apply poisons and create them from various materials.
 
-### Harvesting poisons
+##### Harvesting poisons
 A character can instead attempt to harvest poison from a poisonous creature, such as a snake, wyvern, or carrion crawler. The creature must be incapacitated or dead, and the harvesting requires 1d6 minutes followed by a DC 15 Intelligence (*Nature*) check. On a successful check, the character harvests enough poison for a single dose. On a failed check, the character is unable to extract any poison. If the character fails the check by 5 or more, the character is subjected to the creature's poison.
 
 ## <a class="internal-link" name="internal-HarvestedPoisons">Harvested Poisons</a>
 
 <div class="columnsthree">
 
--   ### Harvested Poisons
-    These poisons must be harvested from a recently dead or incapacitated creature. It requires no further preparation.
+-   These poisons must be harvested from a recently dead or incapacitated creature. It requires no further preparation.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Poison | Type | Price per Dose |
     |:-------|:-----|---------------:|
@@ -62,9 +61,6 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
     | Wyvern venom | Injury | 120 gp |
 
     </div>
-
-    ### Harvested Poison Descriptions
-    Each type of poison has its own debilitating effects.
 
 -   #### Aboleth Oil (Contact)
     Aboleth oil is impossibly rare, and incredibly dangerous. Coming into contact with it accidentally can quickly spell death for most creatures.
@@ -131,10 +127,9 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
 
 <div class="columnsthree">
 
--   ### Contact Poisons
-    Contact poison can be smeared on an object and remains potent until it is touched or washed off. A creature that touches contact poison with exposed skin suffers its effects.
+-   Contact poison can be smeared on an object and remains potent until it is touched or washed off. A creature that touches contact poison with exposed skin suffers its effects.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Poison | Type | Price per Dose |
     |:-------|:-----|---------------:|
@@ -145,9 +140,6 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
     | Sunlight Oil | Contact | 130 gp |
 
     </div>
-
-    ### Contact Poisons Descriptions
-    Each type of poison has its own debilitating effects.
 
 -   #### Black Ivy Paste (Contact)
     The black ivy plant is rare, but extremely poisonous. Its leaves can be ground into a thin paste and spread upon surfaces to injure those that touch it.
@@ -180,10 +172,9 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
 
 <div class="columnsthree">
 
--   ### Ingested Poisons
-    A creature must swallow an entire dose of ingested poison to suffer its effects. The dose can be delivered in food or a liquid. The DM may decide that a partial dose has a reduced effect, such as allowing advantage on the saving throw or dealing only half damage on a failed save.
+-   A creature must swallow an entire dose of ingested poison to suffer its effects. The dose can be delivered in food or a liquid. The DM may decide that a partial dose has a reduced effect, such as allowing advantage on the saving throw or dealing only half damage on a failed save.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Poison | Type | Price per Dose |
     |:-------|:-----|---------------:|
@@ -202,9 +193,6 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
     | Truth Serum | Ingested | 15 gp |
 
     </div>
-
-    ### Ingested Poisons Descriptions
-    Each type of poison has its own debilitating effects.
 
 -   #### Assassin's Blood (Ingested)
     Assassin's blood is the primary tool of assassins that wish to subtly eliminate their targets, often mixing a dose into food or drink.
@@ -261,10 +249,9 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
 
 <div class="columnsthree">
 
--   ### Inhaled Poisons
-    These poisons are powders or gases that take effect when inhaled. Blowing the powder or releasing the gas subjects creatures in a 5-foot cube to its effect. The resulting cloud dissipates immediately afterward. Holding one’s breath is ineffective against inhaled poisons, as they affect nasal membranes, tear ducts, and other parts of the body.
+-   These poisons are powders or gases that take effect when inhaled. Blowing the powder or releasing the gas subjects creatures in a 5-foot cube to its effect. The resulting cloud dissipates immediately afterward. Holding one’s breath is ineffective against inhaled poisons, as they affect nasal membranes, tear ducts, and other parts of the body.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Poison | Type | Price per Dose |
     |:-------|:-----|---------------:|
@@ -277,9 +264,6 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
     | Malice | Inhaled | 25 gp |
     | Noxious aromatic | Inhaled | 15 gp |
     </div>
-
-    ### Inhaled Poisons Descriptions
-    Each type of poison has its own debilitating effects.
 
 -   #### Anosmia (Inhaled)
     A creature subjected to this poison must make a DC 18 Constitution saving throw. On a failed save, the creature loses its sense of smell for 48 hours. If the creature relies on smell to locate other creatures, it can no longer do so. The creature automatically fails any Wisdom (Perception) check that relies on smell. If the creature has the keen smell trait, it must also succeed on a Wisdom saving throw or act as though affected by the *confusion* spell during their next turn.
@@ -314,10 +298,9 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
 
 <div class="columnsthree">
 
--   ### Injury Poisons
-    Injury poison can be applied to weapons, ammunition, trap components, and other objects that deal piercing or slashing damage, and generally remains potent until delivered through a wound or washed off. A creature that takes piercing or slashing damage from an object coated with the poison is exposed to its effects.
+-   Injury poison can be applied to weapons, ammunition, trap components, and other objects that deal piercing or slashing damage, and generally remains potent until delivered through a wound or washed off. A creature that takes piercing or slashing damage from an object coated with the poison is exposed to its effects.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Poison | Type | Price per Dose |
     |:-------|:-----|---------------:|
@@ -326,9 +309,6 @@ A character can instead attempt to harvest poison from a poisonous creature, suc
     | Healer’s Bane | Injury | 50 gp |
     | Woundweal | Injury | 50 gp |
     </div>
-
-    ### Injury Poisons Descriptions
-    Each type of poison has its own debilitating effects.
 
 -   #### Bloodfire Paste (Injury)
     Once injured, the poison reacts with the creatures blood and begins igniting from within, causing a creature to quickly burn from the inside out. A creature subjected to this poison must make a DC 13 Constitution saving throw, taking 2d10 fire damage on a failed save, and must repeat the saving throw at the start of each of its turns. On each successive failed save, the creature takes 1d6 fire damage. After three successful saves, the poison ends. This effect cannot effect a creature without blood.

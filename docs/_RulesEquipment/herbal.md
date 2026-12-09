@@ -7,11 +7,17 @@ layout: default
 
 Herbal remedies are special herbal poultices, potions, and other curatives that can be used to heal wounds and increase one’s strength and senses. Creating herbal remedies requires a Herbalism Kit. These remedies can usually be bought in any town or village.
 
-<img src='https://i.pinimg.com/600x315/90/dd/c9/90ddc977068e4f05f7799f89802396e0.jpg' style='width:65%;padding:20px' />
+Foraging for herbs can be a useful way to gather ingredients for herbal remedies. Characters proficient in the Herbalism Kit can attempt to identify and collect useful plants in the wild. The success of foraging depends on the environment and the availability of specific herbs. <a href="herbalism.html">In-depth Herbalism rules can be found here.</a>
+
+Rules for creating and using herbal remedies can be found in the <a href="../RulesCharacter/skills.html#skill-herbalism">Herbalism skill section</a>.
+
+## Herbal Remedies List
 
 <div class="columnsthree">
 
--   <div class="block classTable frame" markdown="1">
+- <img src='../assets/images/herbal.jpg' style='width:100%;padding:20px' />
+
+-   <div class="block classTable fillClassTable frame" markdown="1">
 
     | Herbal items | Cost |
     |:-------------|:----:|
@@ -212,7 +218,7 @@ Herbal remedies are special herbal poultices, potions, and other curatives that 
 
     When healing, roll the same die as your most common hit die. If you don't have a hit die value for any reason, roll a d4.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Quality | Recovery | Cost |
     |:--------|:---------|:-----|
@@ -293,7 +299,7 @@ Herbal remedies are special herbal poultices, potions, and other curatives that 
 
     You recover some hit points when you drink this potion—the better the quality, the more hit points you are able to restore. When you drink a healing potion, roll the same die as your most common hit die. If you don't have a hit die value for any reason, roll a d4.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Quality | Recovery | Cost |
     |:--------|:---------|:-----|
@@ -312,7 +318,7 @@ Herbal remedies are special herbal poultices, potions, and other curatives that 
 
     You instantly recover a number of expended hit dice when you drink this potion—the better the quality, the more hit dice you recover. You may choose which of your hit dice are restored.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Quality | Recovery | Cost |
     |:--------|:---------|:-----|
@@ -332,7 +338,7 @@ Herbal remedies are special herbal poultices, potions, and other curatives that 
 
     You may ignore some exhaustion for one hour when you drink this potion—the better the quality, the more exhaustion you can ignore.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Quality | Recovery | Cost |
     |:--------|:---------|:-----|
@@ -353,7 +359,7 @@ Herbal remedies are special herbal poultices, potions, and other curatives that 
 
     The better the quality, the more temporary hit points you gain. When you drink a potion of vigor, roll the same die as your most common hit die. If you don't have a hit die value for any reason, roll a d4.
 
-    <div class="block classTable frame" markdown="1">
+    <div class="block classTable fillClassTable frame" markdown="1">
 
     | Quality | Recovery | Save DC | Cost |
     |:--------|:---------|:--------|:-----|

@@ -7,10 +7,6 @@ layout: default
 # Multiclassing
 Multiclassing allows you to gain levels in multiple classes. Doing so lets you mix the abilities of those classes to realize a character concept that might not be reflected in one of the standard class options.
 
-As you advance in levels, you might primarily remain a member of your original class with just a few levels in another class, or you might change course entirely, never looking back at the class you left behind. You might even start progressing in a third or fourth class. Compared to a single-class character of the same level, you'll sacrifice some focus in exchange for versatility.
-
-Your levels in all your classes are added together to determine your character level. For example, if you have three levels in wizard and two in fighter, you're a 5th-level character.
-
 <div class="block classTable halfClassTable frame" markdown="1">
 
 ##### Prerequisites
@@ -35,6 +31,11 @@ Your levels in all your classes are added together to determine your character l
 | Warlock | Intelligence 13 |
 | Wizard | Intelligence 13 |
 </div>
+
+As you advance in levels, you might primarily remain a member of your original class with just a few levels in another class, or you might change course entirely, never looking back at the class you left behind. You might even start progressing in a third or fourth class. Compared to a single-class character of the same level, you'll sacrifice some focus in exchange for versatility.
+
+Your levels in all your classes are added together to determine your character level. For example, if you have three levels in wizard and two in fighter, you're a 5th-level character.
+
 
 ### Prerequisites
 To qualify for a new class, you must meet the requirements for both your current class and your new one, as shown in the Multiclassing Prerequisites table. For example, a rogue who decides to multiclass into the wizard class must have both Dexterity and Intelligence scores of 13 or higher. Without the full training that a beginning character receives, you must be a quick study in your new class, having a natural aptitude that is reflected by higher-than-average ability scores.

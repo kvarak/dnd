@@ -35,6 +35,8 @@ collections:
     output: true
   Classes2:
     output: true
+  Familiars:
+    output: true
   Folk:
     output: true
   FolkGeneric:
@@ -50,10 +52,6 @@ collections:
   RulesCombat:
     output: true
   RulesEquipment:
-    output: true
-  RulesExtra:
-    output: true
-  RulesMagic:
     output: true
   Specific:
     output: true

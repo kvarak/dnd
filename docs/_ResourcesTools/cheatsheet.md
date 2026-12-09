@@ -658,7 +658,7 @@ Each craft group is purchased separately; higher sub-skills require lower ones f
 
 ## Ranged Weapon Properties
 
-**Ammunition** - drawing ammo requires two hands; recover ½ after battle.
+**Ammunition** - drawing ammo requires two hands.
 
 **Conceal** - Sleight of Hand vs Perception; attack = advantage.
 
