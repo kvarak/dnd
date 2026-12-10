@@ -711,7 +711,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='../assets/images/emerald-wyrmling.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/emerald-wyrmling.webp' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1278,7 +1278,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   A mote of earth usually takes the shape of a tiny boulder, with small arms and legs that it can draw inside its body to assume a roundish shape.
 
-  <div class="centerimg"><img src='../assets/images/mote-of-earth.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/mote-of-earth.jpg' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1336,7 +1336,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='../assets/images/mote-of-fire.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/mote-of-fire.jpg' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1396,7 +1396,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='../assets/images/mote-of-light.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/mote-of-light.jpg' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1454,7 +1454,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='../assets/images/mote-of-water.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/mote-of-water.jpg' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>

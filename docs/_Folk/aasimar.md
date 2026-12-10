@@ -29,12 +29,12 @@ These dreams help shape an aasimar, granting a sense of destiny and a desire for
 Each aasimar can count a specific celestial agent of the gods as a guide.
 This entity is typically a deva, an angel who acts as a messenger to the mortal world.
 
+<img src='../assets/images/zyriel-thandor-vm6b-portrait-3441143739.png' style='float:right;width:30%;padding:10px' />
+
 ### Hidden Wanderers
 
 While aasimar are strident foes of evil, they typically prefer to keep a low profile.
 An aasimar inevitably draws the attention of evil cultists, fiends, and other enemies of good, all of whom would be eager to strike down a celestial champion if they had the chance.
-
-<img src='../assets/images/aasimar.png' style='float:right;width:40%;padding:10px' />
 
 When traveling, aasimar prefer hoods, closed helms, and other gear that allows them to conceal their identities.
 They nevertheless have no compunction about striking openly at evil. The secrecy they desire is never worth endangering the innocent.
@@ -139,7 +139,7 @@ Choose one of them for your character.
   Protector aasimar are charged by the powers of good to guard the weak, to strike at evil wherever it arises, and to stand vigilant against the darkness.
   From a young age, a protector aasimar receives advice and directives that urge to stand against evil.
 
-  <img src='../assets/images/protector-aasimar.png' style='float:right;width:50%;padding:10px' />
+  <img src='../assets/images/Aasimar-1024x800-1-3513167031.jpg' style='float:right;width:50%;padding:10px' />
 
   **Radiant Soul**.
   Starting at 3rd level, you can use your _**action**_ to unleash the divine energy within yourself, causing your eyes to glimmer and two luminous, incorporeal wings to sprout from your back.
@@ -154,7 +154,7 @@ Choose one of them for your character.
 
   An aasimar who was touched by dark powers as a youth or who turns to evil in early adulthood can become one of the fallen-a group of aasimar whose inner light has been replaced by shadow.
 
-  <img src='../assets/images/fallen-aasimar.png' style='float:right;width:50%;padding:10px' />
+  <img src='../assets/images/mikhail-palamarchuk-fallen-aasimar-2555516840.jpg' style='float:right;width:50%;padding:10px' />
 
   **Necrotic Shroud**.
   Starting at 3rd level, you can use your _**action**_ to unleash the divine energy within yourself, causing your eyes to turn into pools of darkness and two skeletal, ghostly, flightless wings to sprout from your back.
@@ -392,7 +392,7 @@ When you select one of these classes, it is modified as follows:
 
   A skilled fighter can easily defeat a far stronger, but unskilled brute.
   It is not how hard you hit, but the precision of your strikes.
-  
+
   Choose Strength or Dexterity.
   Whenever the Fighter class description calls for your chosen ability modifier, you can increase that modifier by 3, up to a maximum equal to your proficiency bonus.
   This also applies to attack and damage rolls.

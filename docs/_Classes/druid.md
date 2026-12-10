@@ -5,6 +5,9 @@ layout: default
 
 <div class="toc" markdown="1">
 
+##### Dual Classes
+<a href="../Classes2/dualclasses.html#cataclysm">Cataclysm</a><br>
+
 ##### [Druid Circles](#internal-druid-circles)
 <a href="#circle-of-blood">Circle of Blood</a><br/>
 <a href="#the-circle-of-dreams">Circle of Dreams</a><br/>
@@ -31,6 +34,11 @@ Within the purity of the elements and the order of the wilds lingers a power bey
 Druids are the caretakers of the natural world, and it is said that in time a druid becomes the voice of nature, speaking the truth that is too subtle for the general populace to hear. Many who become druids find that they naturally gravitate toward nature; its forces, cycles, and movements fill their minds and spirits with wonder and insight. Many sages and wise folk have studied nature, writing volumes about its mystery and power, but druids are a special kind of being: at some point, they begin to embody these natural forces, producing magical phenomena that link them to the spirit of nature and the flow of life. Because of their strange and mysterious power, druids are often revered, shunned, or considered dangerous by the people around them.
 
 Your druid character might be a true worshiper of nature, one who has always scorned civilization and found solace in the wild. Or your character could be a child of the city who now strives to bring the civilized world into harmony with the wilderness. You can use the sections that follow to flesh out your druid, regardless of how your character came to the profession.
+
+### Dual Classes
+A druid can also take a dual class, which combines druid with another class. Dual classes do not use a Druid Circle. Instead, you gain the druid features listed below at the levels a circle would normally grant features. The full rules are on the [dual classes page](../Classes2/dualclasses.html).
+
+**<a href="../Classes2/dualclasses.html#cataclysm">Cataclysm</a>**: A druid in tune with the wild who strikes down those that throw the natural world out of balance. Combines druid with barbarian.
 
 ## Druid Class Features
 
