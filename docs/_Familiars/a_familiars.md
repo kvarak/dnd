@@ -170,6 +170,9 @@ The following is common to all familiar summoning spells unless stated otherwise
 
     </div><br/><br/>
 
+- <img src='../assets/images/bonded-familiars-768x543-3196077911.jpg' style='width:100%;padding:20px' />
+
+
 </div>
 
 
@@ -242,7 +245,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   The almiraj is a small magical beast resembling a rabbit with a unicorn-like horn in the middle of its forehead. They are popular familiars among witches.
 
-  <div class="centerimg"><img src='https://media-waterdeep.cursecdn.com/avatars/thumbnails/30/740/1000/1000/636395097245241750.png' style='width:45%'/></div>
+  <div class="centerimg"><img src='../assets/images/almiraj-dndbeyond.png' style='width:45%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -285,7 +288,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='https://i.pinimg.com/originals/a0/b0/1c/a0b01c1fe7b7a37d30933006cc1ba2e8.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/amethyst-wyrmling.png' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -388,7 +391,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='https://i.pinimg.com/originals/44/e7/8e/44e78eee6ad38573d4fa3e283f22aeb2.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/cat-familar.png' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -608,7 +611,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='https://cdn.draconic.io/media/images/dnd5e/creature/crawling-claw.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/crawling-claw.jpg' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -664,7 +667,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   What more could one want than an obedient donkey?
 
-  <div class="centerimg"><img src='https://cdn.pixabay.com/photo/2018/12/02/02/37/donkey-3850616__480.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/donkey-3850616__480.png' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -769,7 +772,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  <div class="centerimg"><img src='https://paintingvalley.com/drawings/flying-books-drawing-26.png' style='width:65%'/></div>
+  <div class="centerimg"><img src='../assets/images/flying-books-drawing-26.png' style='width:65%'/></div>
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -1170,6 +1173,12 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
+  <div class="centerimg"><img src='../assets/images/mechanical-wyrmling.jpg' style='width:65%'/></div>
+
+  </td></tr>
+  <tr><td><hr></td></tr>
+  <tr><td markdown="1" class="monster">
+
   **Armor Class**   13 (natural armor)<br/>
   **Hit Points** 	  6 (2d4 + 2)<br/>
   **Speed** 			  20 ft, fly 25 ft
@@ -1562,7 +1571,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
-  It looks like a normal chicken, but has divination powers. Peple knowledgable about this draw runew on the ground. Where the chicken nests indicates the future.
+  It looks like a normal chicken, but has divination powers. Peple knowledgable about this draw runes on the ground. Where the chicken nests indicates the future.
 
   </td></tr>
   <tr><td><hr></td></tr>
@@ -2076,6 +2085,12 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
 
+  <div class="centerimg"><img src='../assets/images/spidercat.jpg' style='width:65%'/></div>
+
+  </td></tr>
+  <tr><td><hr></td></tr>
+  <tr><td markdown="1" class="monster">
+
   Neither a spider nor a cat, a spiny long-limbed mammal with too many joints.
 
   </td></tr>
@@ -2327,6 +2342,10 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   <div class="centerimg"><img src='../assets/images/wingedpiglet.png' style='width:65%'/></div>
 
+  </td></tr>
+  <tr><td><hr></td></tr>
+  <tr><td markdown="1" class="monster">
+
   **Armor Class**   12 (natural armor)<br/>
   **Hit Points** 	  4 (1d6 + 1)<br/>
   **Speed** 			  30 ft, fly 30 ft
@@ -2377,6 +2396,12 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><i>Tiny beast</i></td></tr>
   <tr><td><hr></td></tr>
   <tr><td markdown="1">
+
+  <div class="centerimg"><img src='../assets/images/Flying+Monkey-1012791614.webp' style='width:65%'/></div>
+
+  </td></tr>
+  <tr><td><hr></td></tr>
+  <tr><td markdown="1" class="monster">
 
   **Armor Class**   12<br/>
   **Hit Points** 	  7 (2d4 + 2)<br/>
