@@ -315,7 +315,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  ***Innate Spellcasting.*** The wyrmling's can innately cast a number of spells, requiring no material components:<br/>
+  ***Innate Spellcasting.*** The wyrmling can innately cast a number of spells, requiring no material components:<br/>
   At will: *mage hand*<br/>
   1/day: *shield*
 
@@ -742,7 +742,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
   <tr><td><hr></td></tr>
   <tr><td markdown="1" class="monster">
 
-  ***Innate Spellcasting.*** The wyrmling's can innately cast a number of spells, requiring no material components:<br/>
+  ***Innate Spellcasting.*** The wyrmling can innately cast a number of spells, requiring no material components:<br/>
   At will: *prestidigitation*<br/>
   1/day: *fog cloud*
 
@@ -979,7 +979,7 @@ A familiar is an individual, and as such has a personality. When summoning your 
 
   Gore crows are birds whose corpses have been granted a twisted mimicry of life, often protecting the skies above territories claimed by necromancers.
 
-  The resurrection process used when creating gore crows darkens the feathers of any bird affected. This gives the creature it's characteristic crow-like appearance, in reality a gore crow can be any breed of bird.
+  The resurrection process used when creating gore crows darkens the feathers of any bird affected. This gives the creature its characteristic crow-like appearance, in reality a gore crow can be any breed of bird.
 
   </td></tr>
   <tr><td><hr></td></tr>
