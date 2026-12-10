@@ -5,6 +5,10 @@ layout: default
 
 <div class="toc" markdown="1">
 
+##### Dual Classes
+<a href="../Classes2/dualclasses.html#bannerlord">Bannerlord</a><br>
+<a href="../Classes2/dualclasses.html#gladiator">Gladiator</a><br>
+
 ##### <a href="#fighter-origins">Fighter Origins</a>
 
 ##### <a href="#martial-archetypes">Martial Archetypes</a>
@@ -34,7 +38,6 @@ layout: default
 
 **Halfling**<br/>
 <a href="#restricted-to-halfling-characters">Warsling Sniper</a>
-
 
 ##### <a href="#fighting-styles">Fighting Styles</a>
 
@@ -88,6 +91,13 @@ When the battle is done, enemies and allies alike stare in awe at the sight of y
 | 9 | Praising surviving enemies for a job well done, no hard feelings
 | 10 | There is no time to celebrate, for your war is eternal!
 
+
+## Dual Classes
+A fighter can also take a dual class, which combines fighter with another class. Dual classes do not use a Martial Archetype. Instead, you gain the fighter features listed below at the levels an archetype would normally grant features. The full rules are on the [dual classes page](../Classes2/dualclasses.html).
+
+**<a href="../Classes2/dualclasses.html#bannerlord">Bannerlord</a>**: The noble, steadfast leader of the battlefield, who bolsters allies with their presence. Combines fighter with bard.
+
+**<a href="../Classes2/dualclasses.html#gladiator">Gladiator</a>**: A fighter who has honed their skills in the arena, with the roar of a crowd in their ears. Combines fighter with bard.
 
 ## Class Features
 
@@ -443,7 +453,7 @@ If an option requires a saving throw, your Arcane Shot save DC equals 8 + your p
 
 <div class="columnsthree">
 
-- <img src='../assets/images/fighter-arcanearcher.png' style='float:left;width:100%;padding:10px' />
+- <img src='../assets/images/fighter-arcanearcher.jpg' style='float:left;width:100%;padding:10px' />
 
 - #### Banishing Arrow
     You use abjuration magic to try to temporarily banish your target to a harmless location in the Feywild. The creature hit by the arrow must succeed on a Charisma saving throw or be banished. While banished in this way, the target’s speed is 0, and it is incapacitated. At the end of its next turn, the target reappears in the space it vacated or in the nearest unoccupied space if that space is occupied.
@@ -510,7 +520,7 @@ If an option requires a saving throw, your Arcane Shot save DC equals 8 + your p
 
 Bulwarks are elite defensive warriors whose strengths shine while fighting side by side with their allies. Though trained to use weapons of all types, they are especially effective when using a protective style of fighting with a weapon and shield. Alone, a Bulwark is a small threat, but when fighting alongside their allies they are impenetrable walls of steel.
 
-<img src='../assets/images/fighter-bulwark.png' style='float:right;width:30%;padding:10px' />
+<img src='../assets/images/bulwark-nondescript-dwarf-fighter-by-chenthooran-v0-FIu10b4ZSBbGVHRltmn9k_W6TKo0nOxYyfixy3vdLZs-3919806766.jpg' style='float:right;width:30%;padding:10px' />
 
 ### Guardian Stance
 As long as you are wielding a shield, you can use a ***bonus action*** to enter a Guardian Stance. This Stance lasts indefinitely and ends early if you are incapacitated or end it as a free action. While in this Stance, you gain the following features:
@@ -967,7 +977,7 @@ You learn three runic augmentations of your choice, which are detailed under “
 
 You learn two additional augmentations at 7th, 10th, 15th, and 18th level. Each time you learn new augmentations, you can choose to replace one you already know with a different one.
 
-<img src='../assets/images/fighter-runeguard.png' style='float:left;width:30%;padding:10px' />
+<img src='../assets/images/Rune-Knight-145744513.jpg' style='float:left;width:30%;padding:10px' />
 
 #### Ritual Crafting
 Each runic combination must be inscribed and empowered into your equipment over the course of 8 hours. Each piece of equipment must be within your reach throughout the ritual, at the conclusion of which, you infuse a part of your being into the runes, causing them to glow slightly with your own spiritual essence. The rune’s power fades if it moves more than 100 feet away from you and can’t be used by anyone other than you.

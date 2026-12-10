@@ -14,7 +14,7 @@
   subheaders:
   - header: "The classes"
     folder: "Classes"
-  - header: "Special classes"
+  - header: "Class options"
     folder: "Classes2"
 
 - header: "Folk"

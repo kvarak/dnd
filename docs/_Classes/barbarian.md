@@ -6,6 +6,10 @@ layout: default
 
 <div class="toc" markdown="1">
 
+##### Dual Classes
+<a href="../Classes2/dualclasses.html#bardbarian">Bardbarian</a><br>
+<a href="../Classes2/dualclasses.html#cataclysm">Cataclysm</a><br>
+
 ##### [Primal Paths](#primal-paths)
 <a href="#path-of-the-aquatic-hunter">Path of the Aquatic Hunter</a><br>
 <a href="#path-of-the-berserker">Path of the Berserker</a><br>
@@ -24,27 +28,21 @@ layout: default
 
 ##### Restricted Paths
 **Beastfolk & Tiefling (needs a tail)**<br/>
-<a href="#restricted-to-characters-with-a-tail">Path of the Tailfighter</a>
-
+<a href="#restricted-to-characters-with-a-tail">Path of the Tailfighter</a><br/>
 **Can change shape naturally**<br/>
 <a href="#restricted-to-characters-who-can-change-shape-naturally">Path of the Skinchanger</a><br/>
-
 **Dwarf**<br/>
 <a href="#restricted-to-dwarf-characters">Path of the Battlerager</a><br/>
-<a href="#restricted-to-dwarf-earth-genasi-characters">Path of the Quake Bringer</a>
-
+<a href="#restricted-to-dwarf-earth-genasi-characters">Path of the Quake Bringer</a><br/>
 **Floran**<br/>
-<a href="#restricted-to-floran-characters">Path of the Blighted</a>
-
+<a href="#restricted-to-floran-characters">Path of the Blighted</a><br/>
 **Earth Genasi**<br/>
-<a href="#restricted-to-dwarf-earth-genasi-characters">Path of the Quake Bringer</a>
-
+<a href="#restricted-to-dwarf-earth-genasi-characters">Path of the Quake Bringer</a><br/>
 **Half-Orc**<br/>
-<a href="#restricted-to-orc-half-orc-characters">Eye of Gruumsh</a>
-
+<a href="#restricted-to-orc-half-orc-characters">Eye of Gruumsh</a><br/>
 **Lizardfolk**<br/>
 <a href="#restricted-to-characters-with-a-tail">Path of the Tailfighter</a><br/>
-<a href="#restricted-to-lizardfolk-characters">Path of the Trophy Hunter</a>
+<a href="#restricted-to-lizardfolk-characters">Path of the Trophy Hunter</a><br/>
 
 </div>
 
@@ -58,6 +56,14 @@ The anger felt by a normal person resembles the rage of a barbarian in the same 
 >
 > -- Garin Tristane, general
 
+
+### Dual Classes
+A barbarian can also take a dual class, which combines barbarian with another class. Dual classes do not use a Primal Path. Instead, you gain the barbarian features listed below at the levels a path would normally grant features. The full rules are on the [dual classes page](../Classes2/dualclasses.html).
+
+**<a href="../Classes2/dualclasses.html#bardbarian">Bardbarian</a>**:
+Rage channelled into drums, performance and ceremonial dance. Combines barbarian with bard.
+
+**<a href="../Classes2/dualclasses.html#cataclysm">Cataclysm</a>**: A barbarian in tune with the wild who strikes down those that throw the natural world out of balance. Combines barbarian with druid.
 
 ## Class Features
 As a barbarian, you gain the following class features.
@@ -1720,4 +1726,3 @@ You are able to convey your knowledge and instincts to others. When a friendly c
 Your bloodthirst has been both awakened and heightened by the numerous creatures you've connected to with your trophy rituals. When you reduce a creature to 0 hit points with a melee weapon attack while raging, you can make a bite attack against a different creature.
 
 Additionally, if the slain creature was of the same type as your current trophy, you can immediately move up to half of your movement speed.
-

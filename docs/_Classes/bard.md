@@ -8,6 +8,11 @@ layout: default
 ##### Variant Bard
 <a href="#variant-bard-loreseeker">Loreseeker</a>
 
+##### Dual Classes
+<a href="../Classes2/dualclasses.html#bardbarian">Bardbarian</a><br>
+<a href="../Classes2/dualclasses.html#bannerlord">Bannerlord</a><br>
+<a href="../Classes2/dualclasses.html#gladiator">Gladiator</a><br>
+
 ##### <a href="#bardic-songs">Bardic Songs</a>
 
 ##### <a href="#bard-colleges">Bard Colleges</a>
@@ -150,6 +155,14 @@ You start with the following equipment, in addition to the equipment granted by 
 - *(a)* a diplomat’s pack or *(b)* a scholar's pack
 - Leather armor and a dagger
 
+## Dual Classes
+A bard can also take a dual class, which combines bard with another class. Dual classes do not use a Bard College. Instead, you gain the bard features listed below at the levels a college would normally grant features. The full rules are on the [dual classes page](../Classes2/dualclasses.html).
+
+**<a href="../Classes2/dualclasses.html#bardbarian">Bardbarian</a>**: Rage channelled into drums, performance and ceremonial dance. Combines bard with barbarian.
+
+**<a href="../Classes2/dualclasses.html#bannerlord">Bannerlord</a>**: The noble, steadfast leader of the battlefield, who bolsters allies with their presence. Combines bard with fighter.
+
+**<a href="../Classes2/dualclasses.html#gladiator">Gladiator</a>**: A fighter who has honed their skills in the arena, with the roar of a crowd in their ears. Combines bard with fighter.
 
 ## Bard Class Features
 
