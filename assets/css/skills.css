@@ -1,0 +1,343 @@
+/* Skills Reference view (assets/js/skills.js). Colors inherit from the theme so dark mode works. */
+
+.skills-app {
+  margin-top: 1rem;
+}
+
+.skills-filter-group {
+  margin-bottom: 0.5rem;
+}
+
+.skills-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.skills-filter-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.skills-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.skills-chip {
+  min-height: 2.25rem;
+}
+
+.skills-status {
+  margin-top: 0.75rem;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+[id] {
+  scroll-margin-top: 4rem;
+}
+
+.skill-category {
+  margin-bottom: 0.75rem;
+}
+
+.skill-category > summary {
+  cursor: pointer;
+  padding: 0.1rem 0;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.4);
+}
+
+.skill-category-title {
+  display: inline;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.skill-category-intro {
+  margin: 0.4rem 0;
+}
+
+.skill-subcategory {
+  margin: 0.6rem 0 0.4rem;
+}
+
+.skill-subcategory-title {
+  font-size: 1rem;
+  margin: 0;
+  text-align: left;
+}
+
+.skill-line {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.skill-row {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.4rem;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.skill-toggle,
+.skill-toggle-spacer {
+  flex: 0 0 auto;
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.skill-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0.375rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.skill-toggle:hover {
+  background: rgba(127, 127, 127, 0.15);
+}
+
+.skill-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* A chevron that points right when closed and down when open. */
+.skill-toggle-icon {
+  display: block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateX(-0.1rem) rotate(-45deg);
+  transition: transform 0.15s ease-out;
+}
+
+.skill-toggle[aria-expanded="true"] .skill-toggle-icon {
+  transform: translateY(-0.1rem) rotate(45deg);
+}
+
+.skill-row:hover {
+  background: rgba(127, 127, 127, 0.12);
+}
+
+.skill-row:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.skill-row.is-selected {
+  background: rgba(127, 127, 127, 0.2);
+  border-color: rgba(127, 127, 127, 0.4);
+  box-shadow: inset 3px 0 0 currentColor;
+}
+
+.skill-name {
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.skill-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  opacity: 0.85;
+}
+
+.skill-children {
+  margin-left: 0.5rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid rgba(127, 127, 127, 0.35);
+}
+
+.skills-layout {
+  display: block;
+}
+
+.skills-panel {
+  display: none;
+  background-color: var(--bs-body-bg, #fff);
+  padding: 0.75rem 1rem 1rem;
+  border: 1px solid rgba(127, 127, 127, 0.4);
+  border-radius: 0.5rem;
+}
+
+.skills-copy,
+.skills-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  line-height: 1;
+}
+
+.skills-pin.is-pinned svg {
+  fill: currentColor;
+}
+
+.skills-pins-bar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.skills-pins .skill-panel-content {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(127, 127, 127, 0.4);
+}
+
+.skills-copy.is-copied {
+  color: #198754;
+}
+
+.skills-panel-empty {
+  margin: 0.5rem 0;
+  opacity: 0.75;
+}
+
+.skill-panel-content {
+  animation: skills-panel-in 0.2s ease-out;
+}
+
+.skill-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.3rem 0.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.skill-panel-title {
+  font-size: 1.1rem;
+  margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+  border: 0;
+  clear: none;
+  font-variant: normal;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+.skill-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.3rem;
+  margin-left: auto;
+}
+
+.skill-trail {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-bottom: 0.35rem;
+}
+
+.skill-meta {
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+}
+
+.skill-note {
+  font-size: inherit;
+  font-style: italic;
+  margin-bottom: 0.2rem;
+}
+
+@media (min-width: 992px) {
+  .skills-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .skills-panel {
+    display: block;
+    position: sticky;
+    top: 4.5rem;
+    max-height: calc(100vh - 5.5rem);
+    overflow-y: auto;
+  }
+}
+
+/* Phones: the panel slides up as a sheet for the active skill; pins are desktop only. */
+@media (max-width: 991.98px) {
+  .skills-pin,
+  .skills-pins {
+    display: none;
+  }
+
+  .skills-app.has-selection .skills-panel {
+    display: block;
+    position: fixed;
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 0.5rem;
+    max-height: 60vh;
+    overflow-y: auto;
+    z-index: 1040;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
+  }
+
+  .skills-app.has-selection {
+    padding-bottom: 62vh;
+  }
+}
+
+@keyframes skills-panel-in {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-panel-content {
+    animation: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .skill-category-title {
+    font-size: 1.05rem;
+  }
+
+  .skill-children {
+    margin-left: 0.25rem;
+    padding-left: 0.4rem;
+  }
+}

@@ -29,3 +29,6 @@ trait-analysis.html
 
 # Generated searchable data
 _data/searchable_*.yml
+
+# Generated from _data/skills.toml (edit the TOML instead)
+_data/skills.json

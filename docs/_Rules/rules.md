@@ -10,6 +10,7 @@ type: index
 <h5><a href="#internal-Combat">Combat</a></h5>
 <h5><a href="#internal-SpellsAndMagic">Spells</a></h5>
 <h5><a href="#internal-Equipment">Equipment</a></h5>
+<h5><a href="#internal-Crafting">Crafting</a></h5>
 <h5><a href="#internal-Travel">Travel</a></h5>
 <h5><a href="#internal-Adventuring">Adventuring</a></h5>
 <h5><a href="#internal-WaterRules">Water Rules</a></h5>
@@ -332,6 +333,57 @@ In the Varlyn rules, players will find guidelines and mechanics specific to the 
 -   ### <a class="internal-link" name="internal-Weapons">Weapons</a>
 
     Every weapon belongs to a category, which decides its statistics. More information can be found on the <a href="../RulesEquipment/weapons.html">Weapon page</a>.
+
+</div>
+
+## <a class="internal-link" name="internal-Crafting">Crafting</a>
+
+The below is *Generic rules for crafting* items in the game. Some other crafting skills might have their own specific rules and procedures, for instance the <a href="../RulesCharacter/skills.html#alchemy">Alchemy</a> and the <a href="../RulesCharacter/skills.html#herbalism">Herbalism</a> skills. If a skill has specific crafting rules that contradict the generic rules, the specific rules take precedence over the generic rules outlined here.
+
+<div class="columnsthree">
+
+-   ### Guilds
+    One thing to keep in mind is that crafting items and selling them in an area where there is a guild, is only allowed for master crafters. As an apprentice or journeyman you can be employed by a master or maybe help fixing minor stuff for people. Doing more than that could involve legal repercussions and other kinds of problems if found out. Note that this would only apply in areas where there are guilds, which is exclusively human urban and rural areas.
+
+-   ### Generic rules for crafting
+    If you have a skill in crafting you have enough knowledge to manufacture and repair objects of a certain type, provided you have the materials and tools required. However, this skill also cover other things related to your type of crafting skill, such as knowing how to get in touch with other crafters or a crafter's guild, how to get hold of raw materials, appraising the price and quality of an objects and deducing where and how items of your type would be best sold or bought.
+
+-   No matter your actual skill, in most cultures you would be considered an apprentice. During downtime in human urban and rural areas, this allows you to practice your profession in exchange for food, lodging and formal training in the craft, essentially allowing you to live a poor lifestyle without paying the cost.
+
+-   #### Crafting
+    In general, to craft an item you need the proper tools and raw materials worth half the listed value of the created item.  When attempting to craft an item, follow these steps.
+
+-   **1. Determine the final value of the item.** This would normally be the listed market price, but a skilled crafter might want to display his craftsmanship and increase the final market value with any amount. During a full work day you make up to 10 gp of progress towards the final cost of the item, or 5 gp of progress if you work as a camp activity, i.e. spending half that in raw materials. Items do not have to be worked on during consecutive days.
+
+-   **2. Make a Wisdom (Craft) check.** At the end of a day's work make a Wisdom (Craft) check and see the first applicable result below.
+
+-   <div class="block classTable fillClassTable frame" markdown="1">
+
+    #### Wisdom (Craft) check
+    | Result | Effect |
+    |:-------------:|:-------------|
+    | natural 1 | You find a flaw in the design. Today's raw materials are wasted, and you have to readjust your plans. Choose one of the **A** options below. |
+    | 0 or lower | You messed up really bad. Today's raw materials are wasted, as well as any progress you have made so far. You will have to start over. |
+    | 1-4 | Not a good day. Today's raw materials are wasted and no progress is made. |
+    | 5-10 | Something goes wrong but you can still save today's progress if you spend 20% extra materials. If you choose not to, today's raw materials are wasted and no progress is made. |
+    | 11-24 | Crafting is progressing as expected. |
+    | 25 or more | A good day's work. Choose one of the **B** options below. |
+
+    </div>
+
+-   **Natural 1 - A options:**<br/>
+    **A1.** Continue working, but with -5 on all checks to craft this item until completed.<br/>
+    **A2.** Take some time to think about the problem. Instead of making progress and spending raw materials after each work day, make an Intelligence (Craft) check against DC 12. After a success you can continue your progress as before.<br/>
+    **A3.** Restart the project. Any progress made this far is wasted.
+
+-   **25 or more - B options:**<br/>
+    **B1.** Spend only 50% of the raw materials for the same progress.<br/>
+    **B2.** You can spend raw materials and gain progress for two day's work.<br/>
+    **B3.** Gain +5 on the next Craft check you make during the next week.<br/>
+    **B4.** If this is the final check during the crafting of an item, you can increase the final value by 10%.
+
+-   #### Helping
+    Multiple characters can help cut the time down, with each person making a check and adding to the daily progress. This is contingent on those helping having an appropriate tool proficiency and that the item can allow for others to work on it (a crafting a ring won't have more than one person, while a whole suit of armor could use up to three).
 
 </div>
 
