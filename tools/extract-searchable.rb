@@ -6,6 +6,17 @@
 # Follows core principle: Reduce complexity (simple regex parsing)
 
 require 'yaml'
+require 'json'
+
+# Skills come from the generated _data/skills.json (built from skills.toml by
+# tools/build-skills.js), the same source the skills page renders from.
+def extract_skills_json(file_path, collection_name)
+  data = JSON.parse(File.read(file_path))
+  data['skills'].map do |skill|
+    description = skill['description'].to_s.gsub(/[*_`]/, '').gsub(/\s+/, ' ').strip[0..299]
+    { 'name' => skill['name'], 'id' => skill['id'], 'description' => description, 'collection' => collection_name }
+  end
+end
 
 def extract_skills(file_path, collection_name)
   return [] unless File.exist?(file_path)
@@ -296,7 +307,7 @@ end
 puts "🔍 Extracting searchable content..."
 
 # Extract skills
-skills = extract_skills('docs/_RulesCharacter/skills.md', 'skills')
+skills = extract_skills_json('_data/skills.json', 'skills')
 puts "  Found #{skills.length} skills"
 
 # Extract combat skills

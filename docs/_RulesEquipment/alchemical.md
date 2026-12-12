@@ -7,7 +7,7 @@ layout: default
 
 Creating alchemical items requires alchemist’s supplies. Alchemists selling these items can usually be found in cities and larger towns.
 
-The details on how to craft alchemical items can be found on the <a href="../RulesCharacter/skills.html#skill-alchemy">Alchemy skill section</a>.
+The details on how to craft alchemical items can be found on the <a href="../RulesCharacter/skills.html#alchemy">Alchemy skill section</a>.
 
 ## Alchemical Items List
 

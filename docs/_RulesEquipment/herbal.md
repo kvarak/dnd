@@ -9,7 +9,7 @@ Herbal remedies are special herbal poultices, potions, and other curatives that 
 
 Foraging for herbs can be a useful way to gather ingredients for herbal remedies. Characters proficient in the Herbalism Kit can attempt to identify and collect useful plants in the wild. The success of foraging depends on the environment and the availability of specific herbs. <a href="herbalism.html">In-depth Herbalism rules can be found here.</a>
 
-Rules for creating and using herbal remedies can be found in the <a href="../RulesCharacter/skills.html#skill-herbalism">Herbalism skill section</a>.
+Rules for creating and using herbal remedies can be found in the <a href="../RulesCharacter/skills.html#herbalism">Herbalism skill section</a>.
 
 ## Herbal Remedies List
 

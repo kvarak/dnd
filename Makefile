@@ -46,10 +46,18 @@ help:
 	@echo ""
 	@echo "🐳 Everything runs in Docker - no local setup needed!"
 
-# Build Docker image with Jekyll
+# Build Docker image with Jekyll, then generate _data/skills.json (needs the image)
 build:
 	@echo "🐳 Building Docker image with Jekyll..."
 	docker build -t $(DOCKER_IMAGE) .
+	@$(MAKE) skills-data
+
+# Generate _data/skills.json from the _data/skills.toml source
+skills-data:
+	@echo "🎲 Generating skills data from TOML..."
+	@docker run --rm -v $(PWD):/srv/jekyll -w /srv/jekyll $(DOCKER_IMAGE) sh -c " \
+		npm install --silent && \
+		node tools/build-skills.js"
 
 # Extract searchable content (skills, familiars, feats, etc.)
 extract: build
