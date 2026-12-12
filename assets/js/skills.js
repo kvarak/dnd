@@ -12,10 +12,12 @@
   var categoryChipsEl = root.querySelector('[data-chips="categories"]');
   var panelEl = root.querySelector('[data-skills-panel]');
   var panelBodyEl = root.querySelector('[data-skills-panel-body]');
+  // Compact pages hide tag pills and the breadcrumb trail.
+  var compact = root.hasAttribute('data-compact');
 
   // The selected category, or null. Selecting it again clears it.
   var state = { query: '', category: null };
-  var model = { groups: [], byId: {}, childrenOf: {}, instances: [], legacy: {}, total: 0 };
+  var model = { groups: [], byId: {}, childrenOf: {}, instances: [], total: 0 };
   var selectedId = null;
   var PINS_KEY = 'skills-pins';
   var pinnedIds = [];
@@ -24,11 +26,6 @@
 
   function slug(text) {
     return String(text).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  }
-
-  // Matches the keys the old page used for its skill-<name> anchors.
-  function legacyKey(name) {
-    return name.replace(/\s*\(.*?\)\s*/g, '').replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
   }
 
   function h(tag, attrs, children) {
@@ -61,8 +58,6 @@
       node.instances = [];
       node.haystack = (node.name + ' ' + plainText(node.html)).toLowerCase();
       model.byId[node.id] = node;
-      var key = legacyKey(node.name);
-      if (!(key in model.legacy)) model.legacy[key] = node.id;
     });
     nodes.forEach(function (node) {
       node.prerequisites.forEach(function (parentId) {
@@ -97,17 +92,53 @@
     return ids.map(function (id) { return model.byId[id] ? model.byId[id].name : id; });
   }
 
-  function instantiate(entries, depth, parentSkill) {
+  function instantiate(entries, depth, parentSkill, rankNode) {
     return entries.map(function (base) {
       var inst = Object.create(base);
       inst.depth = depth;
       inst.parentSkill = parentSkill;
+      inst.rankNode = rankNode || null;
       inst.category = parentSkill ? parentSkill.category : base.category;
-      inst.children = instantiate(model.childrenOf[base.id] || [], depth + 1, inst);
+      inst.children = instantiateChildren(inst, depth + 1);
       base.instances.push(inst);
       model.instances.push(inst);
       return inst;
     });
+  }
+
+  function rankOf(base) {
+    for (var i = 0; i < base.tags.length; i++) {
+      var match = /^Rank (\d+)$/.exec(base.tags[i]);
+      if (match) return Number(match[1]);
+    }
+    return null;
+  }
+
+  // Children tagged "Rank N" are grouped under a collapsible rank node, listed after the plain children.
+  function instantiateChildren(parent, depth) {
+    var plain = [];
+    var ranks = {};
+    (model.childrenOf[parent.id] || []).forEach(function (base) {
+      var rank = rankOf(base);
+      if (rank === null) {
+        plain.push(base);
+      } else {
+        ranks[rank] = (ranks[rank] || []).concat([base]);
+      }
+    });
+    var out = instantiate(plain, depth, parent, null);
+    Object.keys(ranks).map(Number).sort(function (a, b) { return a - b; }).forEach(function (rank) {
+      out.push(rankNode(rank, ranks[rank], depth, parent));
+    });
+    return out;
+  }
+
+  // A rank node is structural only: it has no row, no rules text and no deep link.
+  function rankNode(rank, bases, depth, parent) {
+    var node = { isRank: true, name: 'Rank ' + rank, depth: depth, parentSkill: parent, category: parent.category };
+    node.children = instantiate(bases, depth + 1, parent, node);
+    model.instances.push(node);
+    return node;
   }
 
   function instanceFor(el) {
@@ -117,6 +148,7 @@
   function badges(node) {
     var out = [];
     if (node.cost !== 1) out.push(h('span', { class: 'badge skill-badge', text: 'Cost ' + node.cost }));
+    if (compact) return out;
     node.tags.forEach(function (tag) {
       if (tag === node.category) return; // already implied by the section it sits in
       out.push(h('span', { class: 'badge skill-badge skill-tag', text: tag }));
@@ -138,6 +170,39 @@
 
   var childSeq = 0;
 
+  // Open/close control shared by skills and rank nodes.
+  function openToggle(node) {
+    childSeq += 1;
+    var childId = 'skill-children-' + childSeq;
+    node.expanded = false;
+    node.toggle = h('button', {
+      type: 'button',
+      class: 'skill-toggle',
+      'aria-expanded': 'false',
+      'aria-controls': childId,
+      'aria-label': 'Expand ' + node.name
+    }, [h('span', { class: 'skill-toggle-icon', 'aria-hidden': 'true' })]);
+    node.toggle.addEventListener('click', function () { setExpanded(node, !node.expanded); });
+    node.childrenEl = h('div', { id: childId, class: 'skill-children', hidden: true }, node.children.map(renderNode));
+    return node.toggle;
+  }
+
+  function renderNode(node) {
+    return node.isRank ? renderRank(node) : renderSkill(node);
+  }
+
+  // The label is plain text: only the toggle opens and closes the rank.
+  function renderRank(node) {
+    node.el = h('div', { class: 'skill skill-rank skill-depth-' + node.depth }, [
+      h('div', { class: 'skill-line' }, [
+        openToggle(node),
+        h('span', { class: 'skill-rank-label', text: node.name })
+      ]),
+      node.childrenEl
+    ]);
+    return node.el;
+  }
+
   function renderSkill(node) {
     var name = h('button', {
       type: 'button',
@@ -149,21 +214,10 @@
     node.row = name;
 
     var lead;
-    node.expanded = false;
     if (node.children.length) {
-      childSeq += 1;
-      var childId = 'skill-children-' + childSeq;
-      node.toggle = h('button', {
-        type: 'button',
-        class: 'skill-toggle',
-        'aria-expanded': 'false',
-        'aria-controls': childId,
-        'aria-label': 'Expand ' + node.name
-      }, [h('span', { class: 'skill-toggle-icon', 'aria-hidden': 'true' })]);
-      node.toggle.addEventListener('click', function () { setExpanded(node, !node.expanded); });
-      node.childrenEl = h('div', { id: childId, class: 'skill-children', hidden: true }, node.children.map(renderSkill));
-      lead = node.toggle;
+      lead = openToggle(node);
     } else {
+      node.expanded = false;
       lead = h('span', { class: 'skill-toggle-spacer', 'aria-hidden': 'true' });
     }
 
@@ -190,7 +244,7 @@
         h('h2', { class: 'skill-panel-title', text: node.name }),
         h('div', { class: 'skill-panel-actions' }, badges(node))
       ])
-    ].concat(node.instances.map(trailParagraph));
+    ].concat(compact ? [] : node.instances.map(trailParagraph));
     if (node.html) body.push(h('div', { class: 'skill-description', html: node.html }));
     reductionNotes(node).forEach(function (note) {
       body.push(h('p', { class: 'skill-note' }, [note.lead].concat(joinLinks(note.ids), [note.tail])));
@@ -200,6 +254,7 @@
 
   function markSelected() {
     model.instances.forEach(function (inst) {
+      if (inst.isRank) return;
       var on = inst.id === selectedId;
       inst.row.classList.toggle('is-selected', on);
       inst.row.setAttribute('aria-pressed', String(on));
@@ -367,6 +422,7 @@
     var matchedIds = {};
 
     function selfMatches(node) {
+      if (node.isRank) return false;
       if (query && node.haystack.indexOf(query) === -1) return false;
       return !state.category || node.category === state.category;
     }
@@ -506,8 +562,7 @@
     copyText(text, function () { flashCopied(button, 'Copy all pinned'); });
   }
 
-  // Resolves a hash to an element: exact ID first, then legacy skill-<name>
-  // anchors and category intro headings used by existing links.
+  // Resolves a hash to an element: exact ID first, then category intro headings.
   function findTarget(hash) {
     var key;
     try {
@@ -519,11 +574,6 @@
 
     var direct = document.getElementById(key);
     if (direct && root.contains(direct)) return direct;
-
-    var legacy = /^skill-(.+)$/.exec(key);
-    if (legacy && model.legacy[legacy[1]]) {
-      return document.getElementById(model.legacy[legacy[1]]);
-    }
 
     var headings = root.querySelectorAll('.skill-category-intro h1, .skill-category-intro h2, .skill-category-intro h3, .skill-category-intro h4, .skill-category-intro h5, .skill-category-intro h6');
     for (var i = 0; i < headings.length; i++) {
@@ -544,7 +594,10 @@
 
     var node = target.classList.contains('skill') ? instanceFor(target) : null;
     if (node) {
-      for (var parent = node.parentSkill; parent; parent = parent.parentSkill) setExpanded(parent, true);
+      for (var parent = node; parent.parentSkill; parent = parent.parentSkill) {
+        if (parent.rankNode) setExpanded(parent.rankNode, true);
+        setExpanded(parent.parentSkill, true);
+      }
       select(node.id, false);
       node.row.scrollIntoView({ block: 'center' });
       node.row.focus({ preventScroll: true });

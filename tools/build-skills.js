@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 
 /**
- * Generates _data/skills.json from the _data/skills.toml source of truth.
+ * Generates _data/skills.json from _data/skills.toml and _data/skills-combat.json from _data/skills-combat.toml.
+ * The two datasets are independent of each other.
  *
  * - Every skill is one flat entry. Its ID is a slug of its name (Acrobatics -> acrobatics).
  * - Skills are emitted in alphabetical order, so the listing does not depend on the TOML order.
@@ -22,8 +23,11 @@ const { parse } = require('smol-toml');
 const sanitizeHtml = require('sanitize-html');
 
 const ROOT = path.join(__dirname, '..');
-const SOURCE = path.join(ROOT, '_data', 'skills.toml');
-const OUTPUT = path.join(ROOT, '_data', 'skills.json');
+// Each source is built on its own into its own output. The two lists never reference each other.
+const DATASETS = [
+  { source: path.join(ROOT, '_data', 'skills.toml'), output: path.join(ROOT, '_data', 'skills.json') },
+  { source: path.join(ROOT, '_data', 'skills-combat.toml'), output: path.join(ROOT, '_data', 'skills-combat.json') },
+];
 
 // Descriptions are authored Markdown. Render to HTML here, once, and sanitize,
 // so the browser only inserts trusted markup and never parses Markdown itself.
@@ -215,19 +219,24 @@ function build(data, errors, headerLines) {
   return { categories, subCategories, skills };
 }
 
-async function main() {
-  ({ marked } = await import('marked'));
-  const source = fs.readFileSync(SOURCE, 'utf8');
-  const data = parse(source);
+function buildDataset({ source: sourcePath, output: outputPath }) {
+  const source = fs.readFileSync(sourcePath, 'utf8');
   const errors = [];
-  const output = build(data, errors, skillHeaderLines(source));
+  const output = build(parse(source), errors, skillHeaderLines(source));
   if (errors.length) {
     for (const e of errors) console.error(`error: ${e}`);
-    process.exit(1);
+    return false;
   }
 
-  fs.writeFileSync(OUTPUT, JSON.stringify(output, null, 2) + '\n', 'utf8');
-  console.log(`Wrote ${output.skills.length} skills to _data/skills.json`);
+  fs.writeFileSync(outputPath, JSON.stringify(output, null, 2) + '\n', 'utf8');
+  console.log(`Wrote ${output.skills.length} skills to _data/${path.basename(outputPath)}`);
+  return true;
+}
+
+async function main() {
+  ({ marked } = await import('marked'));
+  const results = DATASETS.map(buildDataset);
+  if (results.includes(false)) process.exit(1);
 }
 
 main().catch((err) => {
