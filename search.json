@@ -24,7 +24,7 @@ layout: none
 {% for skill in site.data.searchable_combat_skills %}
   {
     "title": {{ skill.name | jsonify }},
-    "url": "{{ site.baseurl }}/RulesCharacter/skills_combat.html#skill-{{ skill.id }}",
+    "url": "{{ site.baseurl }}/RulesCharacter/skills_combat.html#{{ skill.id }}",
     "collection": "combat skills",
     "content": {{ skill.description | jsonify }}
   }{% if forloop.last %}{% if site.data.searchable_familiars.size > 0 %},{% endif %}{% else %},{% endif %}

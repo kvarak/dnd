@@ -52,7 +52,7 @@ build:
 	docker build -t $(DOCKER_IMAGE) .
 	@$(MAKE) skills-data
 
-# Generate _data/skills.json from the _data/skills.toml source
+# Generate _data/skills.json and _data/skills-combat.json from their TOML sources
 skills-data:
 	@echo "🎲 Generating skills data from TOML..."
 	@docker run --rm -v $(PWD):/srv/jekyll -w /srv/jekyll $(DOCKER_IMAGE) sh -c " \

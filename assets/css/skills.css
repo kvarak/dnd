@@ -159,6 +159,11 @@
   margin-right: 0.25rem;
 }
 
+.skill-rank-label {
+  font-style: italic;
+  color: var(--bs-secondary-color, #6c757d);
+}
+
 .skill-badge {
   font-size: 0.75rem;
   font-weight: 600;

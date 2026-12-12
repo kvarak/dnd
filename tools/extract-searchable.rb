@@ -18,114 +18,6 @@ def extract_skills_json(file_path, collection_name)
   end
 end
 
-def extract_skills(file_path, collection_name)
-  return [] unless File.exist?(file_path)
-
-  content = File.read(file_path)
-  skills = []
-
-  # Remove content before the actual skill list starts (headers, TOC, etc)
-  # Skills start after the tab-content div
-  content = content.split('<div class="tab-content">', 2)[1] if content.include?('<div class="tab-content">')
-
-  # Extract all details/summary pairs recursively
-  # This regex captures nested details as well
-  extract_skills_recursive(content, collection_name, skills, nil)
-
-  skills
-end
-
-def extract_skills_recursive(content, collection_name, skills, parent_name)
-  # Find all details/summary blocks at current level
-  # We need to handle nested structures carefully
-
-  pos = 0
-  while pos < content.length
-    # Find next <details><summary>
-    detail_start = content.index('<details><summary>', pos)
-    break unless detail_start
-
-    # Find the matching </details> for this opening
-    summary_end = content.index('</summary>', detail_start)
-    break unless summary_end
-
-    # Extract skill name from summary. Some summaries span multiple lines
-    # (e.g. a trait note like "&nbsp;&nbsp; *Background trait*" on its own
-    # line) - collapse to a single line and drop HTML entities so the id we
-    # compute matches what the browser computes from the rendered DOM
-    # (entities like "&nbsp;" decode to a stripped whitespace char there,
-    # not literal "nbsp" text as raw source would otherwise leave behind).
-    skill_name = content[detail_start + 18...summary_end]
-                   .gsub(/&\w+;/, ' ')
-                   .gsub(/\s+/, ' ')
-                   .strip
-
-    # Clean skill name (remove trait markers, etc)
-    clean_name = skill_name.gsub(/\s*\([^)]*\)\s*/, '').strip
-    skill_id = clean_name.gsub(/[^a-zA-Z0-9]/, '').downcase
-
-    # Find matching closing </details> (need to count nesting)
-    detail_end = find_matching_close_tag(content, detail_start, 'details')
-    break unless detail_end
-
-    # Extract the content between summary and closing details
-    inner_content = content[summary_end + 10...detail_end]
-
-    # Get description (first 300 chars, excluding nested details)
-    description = inner_content.gsub(/<details>.*?<\/details>/m, ' ')
-                                .gsub(/<[^>]+>/, ' ')
-                                .gsub(/\s+/, ' ')
-                                .strip[0..299]
-
-    # Add parent context if this is a nested skill
-    full_name = parent_name ? "#{parent_name} → #{skill_name}" : skill_name
-
-    skills << {
-      'name' => full_name,
-      'id' => skill_id,
-      'description' => description,
-      'collection' => collection_name
-    }
-
-    # Recursively extract nested skills
-    if inner_content.include?('<details>')
-      extract_skills_recursive(inner_content, collection_name, skills, clean_name)
-    end
-
-    # Move past this details block
-    pos = detail_end + 10
-  end
-end
-
-def find_matching_close_tag(content, start_pos, tag)
-  # Find the matching closing tag, accounting for nesting
-  open_tag = "<#{tag}>"
-  close_tag = "</#{tag}>"
-
-  pos = start_pos + open_tag.length
-  depth = 1
-
-  while depth > 0 && pos < content.length
-    next_open = content.index(open_tag, pos)
-    next_close = content.index(close_tag, pos)
-
-    return nil unless next_close
-
-    if next_open && next_open < next_close
-      depth += 1
-      pos = next_open + open_tag.length
-    else
-      depth -= 1
-      if depth == 0
-        return next_close
-      end
-      pos = next_close + close_tag.length
-    end
-  end
-
-  nil
-end
-
 def extract_familiars(file_path)
   return [] unless File.exist?(file_path)
 
@@ -311,7 +203,7 @@ skills = extract_skills_json('_data/skills.json', 'skills')
 puts "  Found #{skills.length} skills"
 
 # Extract combat skills
-combat_skills = extract_skills('docs/_RulesCharacter/skills_combat.md', 'combat skills')
+combat_skills = extract_skills_json('_data/skills-combat.json', 'combat skills')
 puts "  Found #{combat_skills.length} combat skills"
 
 # Extract familiars
@@ -322,7 +214,7 @@ puts "  Found #{familiars.length} familiars"
 # generic pass replaces the old per-content-type heading parsers (alchemical,
 # herbal, poison, splinter religions, old feats) and the whole-page collection
 # loop that used to live in search.json. Skills/combat skills are excluded -
-# they're already indexed above via extract_skills, and their headings live
+# they're already indexed above via extract_skills_json, and their headings live
 # inside collapsed <details> accordion panels, not real page structure, so
 # the generic walker would only add noisy, misleading duplicate entries.
 skills_files = ['docs/_RulesCharacter/skills.md', 'docs/_RulesCharacter/skills_combat.md']
