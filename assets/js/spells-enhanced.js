@@ -519,7 +519,7 @@ class SpellsEnhanced {
 
       // Build QR code URL
       const spellAnchor = (data.Name || spell.name).replace(/\s/g, '');
-      const spellURL = `https://dnd.rigo.nu/RulesMagic/spells.html#${spellAnchor}`;
+      const spellURL = `https://dnd.rigo.nu/Specific/spells.html#${spellAnchor}`;
       const qrCodeURL = `https://api.qrserver.com/v1/create-qr-code/?size=60x60&data=${encodeURIComponent(spellURL)}`;
 
       // Build icon indicators

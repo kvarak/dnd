@@ -77,7 +77,7 @@ fetch(`${basePath}/search.json`)
 // Load and parse spell CSV data
 function loadSpells() {
   // Check cache first
-  const cachedSpells = getCachedData('dnd_spells');
+  const cachedSpells = getCachedData('dnd_spells_v2');
   if (cachedSpells) {
     searchData.push(...cachedSpells);
     spellsLoaded = true;
@@ -115,7 +115,7 @@ function loadSpells() {
 
           spellData.push({
             title: spellName,
-            url: basePath + '/RulesMagic/spells.html#' + spellName.replace(/\s/g, ''),
+            url: basePath + '/Specific/spells.html#' + spellName.replace(/\s/g, ''),
             collection: 'spells',
             content: `${school} spell. ${description}`
           });
@@ -123,7 +123,7 @@ function loadSpells() {
       }
 
       searchData.push(...spellData);
-      setCachedData('dnd_spells', spellData); // Cache for future
+      setCachedData('dnd_spells_v2', spellData); // Cache for future
       spellsLoaded = true;
       console.log('Loaded ' + spellData.length + ' spells for search (cached)');
       updateSearchStatus();
