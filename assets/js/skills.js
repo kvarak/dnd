@@ -440,17 +440,18 @@
       return subtreeHit;
     }
 
+    function hideUnless(el, hit) {
+      if (el) el.hidden = active && !hit;
+    }
+
     model.groups.forEach(function (group) {
       var groupHit = false;
       group.subgroups.forEach(function (sub) {
-        var subHit = false;
-        sub.skills.forEach(function (skill) {
-          if (evaluate(skill)) subHit = true;
-        });
-        if (sub.el) sub.el.hidden = active && !subHit;
+        var subHit = sub.skills.map(evaluate).some(Boolean);
+        hideUnless(sub.el, subHit);
         if (subHit) groupHit = true;
       });
-      if (group.el) group.el.hidden = active && !groupHit;
+      hideUnless(group.el, groupHit);
     });
 
     var matches = Object.keys(matchedIds).length;

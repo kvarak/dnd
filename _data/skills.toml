@@ -932,7 +932,9 @@ tags = ["Trait"]
 prerequisites = ["Sense - Sight"]
 description = '''
 You can see up to 1 mile away with no difficulty, able to discern even fine details as though looking at something no more than 100 ft away from you. You also gain the following benefits.
-- Attacking at long range doesn't impose disadvantage on your ranged weapon attack rolls.- If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.
+
+- Attacking at long range doesn't impose disadvantage on your ranged weapon attack rolls.
+- If you can see a creature's mouth while it is speaking a language you understand, you can interpret what it's saying by reading its lips.
 '''
 
 [[skill]]
