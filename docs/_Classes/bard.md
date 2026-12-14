@@ -325,7 +325,7 @@ At 20th level, when you roll initiative, you regain all uses of Bardic Inspirati
 
 When you reach 2nd level, and again at 6th, 9th, 13th, and 17th level, you learn a bardic song.
 
-You may start a song as an ***action***. After starting a song you can continue it as an ***action*** indefinitely, as long as you keep concentration. If you loose concentration while playing a bardic song, you cannot gain the benefits of the same song again until after a long rest.
+You may start a song as an ***action***. After starting a song you can continue it as an ***action*** indefinitely, as long as you keep concentration. If you lose concentration while playing a bardic song, you cannot gain the benefits of the same song again until after a long rest.
 
 Playing a bardic song requires an instrument, both hands and your mouth, and any target must be able to hear your song to be affected. You can switch songs at the beginning of your turn.
 
