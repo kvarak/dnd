@@ -161,7 +161,7 @@
 
 .skill-rank-label {
   font-style: italic;
-  color: var(--bs-secondary-color, #6c757d);
+  opacity: 0.75;
 }
 
 .skill-badge {
@@ -187,7 +187,7 @@
 
 .skills-panel {
   display: none;
-  background-color: var(--bs-body-bg, #fff);
+  background-color: var(--bg-content);
   padding: 0.75rem 1rem 1rem;
   border: 1px solid rgba(127, 127, 127, 0.4);
   border-radius: 0.5rem;

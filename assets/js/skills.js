@@ -133,9 +133,9 @@
     return out;
   }
 
-  // A rank node is structural only: it has no row, no rules text and no deep link.
+  // A rank node is structural only: it has no row, no rules text, no deep link and is always open.
   function rankNode(rank, bases, depth, parent) {
-    var node = { isRank: true, name: 'Rank ' + rank, depth: depth, parentSkill: parent, category: parent.category };
+    var node = { isRank: true, expanded: true, name: 'Rank ' + rank, depth: depth, parentSkill: parent, category: parent.category };
     node.children = instantiate(bases, depth + 1, parent, node);
     model.instances.push(node);
     return node;
@@ -191,11 +191,12 @@
     return node.isRank ? renderRank(node) : renderSkill(node);
   }
 
-  // The label is plain text: only the toggle opens and closes the rank.
+  // Rank nodes have no toggle: they are always open and only show their label.
   function renderRank(node) {
+    node.childrenEl = h('div', { class: 'skill-children' }, node.children.map(renderNode));
     node.el = h('div', { class: 'skill skill-rank skill-depth-' + node.depth }, [
       h('div', { class: 'skill-line' }, [
-        openToggle(node),
+        h('span', { class: 'skill-toggle-spacer', 'aria-hidden': 'true' }),
         h('span', { class: 'skill-rank-label', text: node.name })
       ]),
       node.childrenEl
@@ -504,7 +505,7 @@
 
   function setAllExpanded(open) {
     model.instances.forEach(function (inst) {
-      if (inst.childrenEl) setExpanded(inst, open);
+      if (inst.childrenEl && !inst.isRank) setExpanded(inst, open);
     });
   }
 
@@ -596,7 +597,6 @@
     var node = target.classList.contains('skill') ? instanceFor(target) : null;
     if (node) {
       for (var parent = node; parent.parentSkill; parent = parent.parentSkill) {
-        if (parent.rankNode) setExpanded(parent.rankNode, true);
         setExpanded(parent.parentSkill, true);
       }
       select(node.id, false);
