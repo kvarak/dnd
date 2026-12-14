@@ -307,7 +307,7 @@ A dwarfs approach to some classes is a bit different than that of other races. W
     <hr class="dividerinfolk">
 
 - ### Cursed
-    Dwarves are notoriously hard to possess, but you are an exception. You loose the *Stubborn as stone* trait. But being a dwarf, you can still resist most of the time. You cannot change form except as a ***reaction*** when being reduced to below half hp, becoming frightened, stunned or any other condition affecting your mind.
+    Dwarves are notoriously hard to possess, but you are an exception. You lose the *Stubborn as stone* trait. But being a dwarf, you can still resist most of the time. You cannot change form except as a ***reaction*** when being reduced to below half hp, becoming frightened, stunned or any other condition affecting your mind.
 
     <hr class="dividerinfolk">
 

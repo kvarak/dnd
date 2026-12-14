@@ -236,7 +236,7 @@ At 1st level, chooses the curse that shapes your other form. Your choice grants 
 
 - **<a href="#internal-lycanthropic">Lycanthropic Curse</a>** - You are filled with animalistic fury and cursed with lycanthropy that changes you into a beast when the full moon hangs high in the sky.
 
-- **<a href="#molded">Molded</a>** - You have been infected with an intelligent ooze, which has slowly made you loose your cohesion.
+- **<a href="#molded">Molded</a>** - You have been infected with an intelligent ooze, which has slowly made you lose your cohesion.
 
 - **<a href="#sealed-dragon">Sealed Dragon</a>** - The sealed dragon curse is not like the others. The cursed form is your original form, and you have been sealed away inside an inferior human body. At times you can release a fraction of your previous might, but mostly you are trapped.
 
@@ -1255,4 +1255,3 @@ Additionally, when in your normal form, you can take on the terrifying visage of
 
 ### Against the Shadow
 Your long fight against the shadow blackening your thoughts grants you a powerful defense against attempts to influence your mind. You gain proficiency with Charisma saves, are immune to the charmed and frightened conditions, and you have advantage on all saving throws against enchantment spells.
-

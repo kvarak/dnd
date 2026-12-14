@@ -114,7 +114,7 @@ In the Varlyn rules, players will find guidelines and mechanics specific to the 
 
     You can use your action to administer first aid to an unconscious creature and attempt to ***stabilize*** it, which requires a successful DC 10 Wisdom (Medicine) check. A stable creature that isn't healed regains 1 hit point after 1d4 hours. However, it does benefit from spending a use from a ***Healer's kit*** if it has remaining hit dice.
 
-    After you regain hp to bring you above 0 hp it takes a few rounds to adjust; you get 6 levels of **combat exhaustion**. This is added to you normal exhaustion, but reaching level 6 (or higher) does not kill you, instead you count as **stunned**. You loose 1 level of combat exhaustion at the start of each of your rounds.
+    After you regain hp to bring you above 0 hp it takes a few rounds to adjust; you get 6 levels of **combat exhaustion**. This is added to you normal exhaustion, but reaching level 6 (or higher) does not kill you, instead you count as **stunned**. You lose 1 level of combat exhaustion at the start of each of your rounds.
 
 - ### Getting Into and Out of Armor
     The time it takes to don or doff armor depends on the armor’s category.
@@ -731,4 +731,3 @@ Specific rules for what happens in and on water. Unless otherwise noted all abil
     Without armor you can swim toward the surface at a rate of 20 ft per round.
 
 </div>
-
