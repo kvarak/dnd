@@ -5,7 +5,7 @@ layout: default
 
 # Age Ailments
 
-Age leaves its mark on everyone and the older characters at our tables should feel it. This table is mainly a roleplaying tool. It is meant to give a character some texture, like a creaky knee, a favourite complaint or a habit that makes them who they are. It isn't meant to optimise or punish.
+Age leaves its mark on everyone and the older characters feel it. This table is mainly a roleplaying tool. It is meant to give a character some texture, like a creaky knee, a favourite complaint or a habit that makes them who they are. It isn't meant to optimise or punish.
 
 Every ailment comes with a drawback and a perk, so none of them is purely a curse. Don't treat the effects as a strict rules burden. Lean into the flavor, play it up when it's fun and let the mechanics back you up when it matters. If an effect gets in the way of the game, talk to your DM and adjust it. Take what works, leave the rest.
 
@@ -25,9 +25,7 @@ Use the age bracket to see how many ailments a character has. Then roll 1d20 on 
 
 ### Life stages by folk
 
-Find your folk in the first column and see which life stage your character's age falls in. Then use the stage in the table above for the number of ailments.
-
-Each folk's stages run from its maturity age to its maximum lifespan, split into equal parts. A "–" means the folk doesn't reach that stage.
+Find your folk in the first column and see which life stage your character's age falls in. Then use the stage in the table above for the number of ailments. A "–" means the stage doesn't apply to that folk.
 
 | Folk | Young | Adult | Mature | Middle-aged | Old | Venerable |
 |---|---|---|---|---|---|---|
@@ -47,7 +45,7 @@ Each folk's stages run from its maturity age to its maximum lifespan, split into
 | Dwarf | – | 0–100 | 101–200 | 201–300 | 301–400 | 401+ |
 | Gnome | ≤40 | 41–130 | 131–225 | 226–315 | 316–405 | 406+ |
 | Floran | ≤19 | 20–215 | 216–410 | 411–605 | 606–805 | 806+ |
-| Elf | ≤19 | 20–80 | 81–140 | 141+ | – | – |
+| Elf | ≤19 | 20–80 | 81+ | - | – | – |
 
 ### Ailment table (1d20)
 
@@ -55,7 +53,7 @@ Each folk's stages run from its maturity age to its maximum lifespan, split into
 |---|---|---|---|---|
 | 1 | Bad back | "It was worse in my day." | Disadvantage on Strength checks after a long day. | Advantage on checks to haul or endure a heavy load. Years of carrying have made you stubborn. |
 | 2 | Trick knee | Comments on every staircase. | Speed is reduced by 5 ft when walking up stairs. | Advantage on Perception checks to sense weather changes. The knee always knows. |
-| 3 | Hard of hearing | Says "what?" a lot. | Disadvantage on hearing-based checks. If you sleep, you get an additional -5 on hearing-based checks. | Advantage on saves against thunder damage and sonic effects and you sleep through noise. |
+| 3 | Hard of hearing | Says "what?" a lot. | Disadvantage on hearing-based checks (unless you have a hearing horn). If you sleep, you are very hard to wake up with noise. | Advantage on saves against thunder damage and sonic effects and you sleep through noise. |
 | 4 | Poor eyesight | Holds things at arm's length. | Disadvantage on seeing at a distance. | Advantage on checks to read, inspect or find details up close. |
 | 5 | Tired and sluggish | Naps in odd places. | Needs an extra hour of rest on a long rest. | Once per long rest, you can reroll a failed save by drawing on hard-won caution. |
 | 6 | Arthritic joints | Predicts rain. | Disadvantage on fine-motor checks in the cold. | Advantage on checks to predict weather or read the terrain. |
