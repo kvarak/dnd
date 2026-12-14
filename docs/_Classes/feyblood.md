@@ -243,7 +243,7 @@ You start with the following equipment, in addition to the equipment granted by 
 
 - any simple weapon
 - a spellcasting focus
-- an entertainer's pack
+- an entertainer's kit
 - a trinket
 
 

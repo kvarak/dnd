@@ -167,6 +167,14 @@ $(document).ready(function() {
       });
     });
 
+    // Pre-filter the Category column from ?category=... (exact, case-insensitive match)
+    var categoryParam = new URLSearchParams(window.location.search).get('category');
+    if (categoryParam) {
+      var escapedCategory = categoryParam.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      contentTable.column(1).search('^' + escapedCategory + '$', true, false).draw();
+      $('#contentTable thead tr:eq(1) th').eq(1).find('input').val(categoryParam.trim());
+    }
+
     // Scroll to anchor after data loads and table is drawn
     if (window.location.hash) {
       setTimeout(function() {

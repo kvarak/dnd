@@ -80,7 +80,7 @@ You are proficient with ***Wisdom*** saving throws.
 You start with the following equipment, in addition to the equipment granted by your background:
 - *(a)* A leather armor and any simple weapon, *(b)* a leather armor and a hand crossbow or *(c)* a heavy crossbow
 - *(a)* A diplomat’s pack or *(b)* an explorer's pack
-- Any two tools or tool kits
+- Any two tools or tool kits from [this list](../RulesEquipment/equipment.html?category=Tools)
 
 ### Adaption
 By necessity you have a nimble mind and take to anything new quickly. If you have seen a creature make any type of ability check, attack roll or Dexterity saving throw within the last 10 minutes, you can spend a Talent die, a d6, and add the number rolled to your own roll of the same type.

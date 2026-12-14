@@ -132,7 +132,7 @@ You start with the following equipment, in addition to the equipment granted by 
 
 - _(a)_ a light crossbow and 20 bolts or _(b)_ any simple weapon
 - _(a)_ an explorer's pack or _(b)_ a scholar's pack
-- an alchemist's kit
+- alchemist's supplies
 - leather armor _(if proficient)_ and a dagger
 
 <div class="card rest" style="clear:right;">
@@ -727,7 +727,7 @@ Once you use this ability, you cannot do so again with the same compliant/charme
 ### Vertigo
 
 You can tap into a mind you have subdued at the moment of clarity and wrack them with pain.
-As a _**reaction**_ when a creature compliant or charmed by you ends that effect and is within 30 ft, you can deal 3d8 psychic damage to the target. 
+As a _**reaction**_ when a creature compliant or charmed by you ends that effect and is within 30 ft, you can deal 3d8 psychic damage to the target.
 You can choose to instead use this feature as a _**bonus action**_ while the creature is compliant or charmed by you, ending the effect.
 
 ### Advanced Sway

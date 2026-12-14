@@ -88,7 +88,7 @@ You start with the following equipment, in addition to the equipment granted by 
 - *(a)* one melee weapon or *(b)* armored gauntlets
 - *(a)* a dagger or *(b)* a shortsword or *(c)* a buckler
 - *(a)* any simple weapon or *(b)* a hand crossbow and 20 crossbow bolts
-- *(a)* a burglar's pack or *(b)* a diplomat's pack or *(c)* an entertainer's pack
+- *(a)* a burglar's pack or *(b)* a diplomat's pack or *(c)* an entertainer's kit
 - *(a)* a leather armor or *(b)* a fancy cloak
 
 ### Archetype

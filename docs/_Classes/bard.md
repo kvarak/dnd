@@ -223,7 +223,7 @@ You are proficient with ***Dexterity*** and ***Charisma*** saving throws.
 #### Equipment
 You start with the following equipment, in addition to the equipment granted by your background:
 - *(a)* rapier, *(b)* a longsword or *(c)* any simple weapon
-- *(a)* a diplomat’s pack or *(b)* an entertainer's pack
+- *(a)* a diplomat’s pack or *(b)* an entertainer's kit
 - *(a)* any musical instrument or *(b)* any book
 - Leather armor *(if proficient)* and a dagger
 
