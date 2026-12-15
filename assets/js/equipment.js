@@ -81,6 +81,7 @@ $(document).ready(function() {
       .then((text) => {
         var data = parseGvizEquipment(text);
         if (!isValidEquipmentData(data)) {
+          console.error('Equipment sheet has no rows with an "Item" column. The header row (Item, Category, Price, Weight, Description) must be the first row of the sheet.');
           throw new Error("Unexpected data format from Google Sheets");
         }
 

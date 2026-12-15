@@ -157,6 +157,9 @@ function loadEquipment() {
     .then(text => {
       const json = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
       const labels = json.table.cols.map(col => col.label);
+      if (!labels.includes('Item')) {
+        console.error('Equipment sheet has no "Item" column header. Equipment search will be empty. The header row (Item, Category, Price, Weight, Description) must be the first row of the sheet.');
+      }
       const getCell = (row, label) => {
         const i = labels.indexOf(label);
         const cell = i !== -1 ? row.c[i] : null;
