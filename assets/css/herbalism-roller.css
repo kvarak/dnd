@@ -1,0 +1,152 @@
+/* Herbalism roller page (assets/js/herbalism-roller.js). Colors come from the theme variables so dark mode works. */
+
+.herb-roller {
+  max-width: 64rem;
+  margin: 1rem auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .herb-roller {
+    grid-template-columns: minmax(16rem, 1fr) minmax(0, 1.5fr);
+    align-items: start;
+  }
+}
+
+.herb-results {
+  min-width: 0;
+}
+
+.herb-card {
+  background: var(--bg-content);
+  border: 1px solid var(--border-details);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.herb-roller .form-label {
+  color: var(--color-text);
+}
+
+.herb-legend {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.herb-terrain {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.25rem 0.75rem;
+}
+
+.herb-terrain label {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.herb-season {
+  border-left: 4px solid;
+  padding-left: 0.5rem;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.herb-season-in {
+  border-color: #2ca66f;
+}
+
+.herb-season-out {
+  border-color: #dc5962;
+}
+
+.herb-dc {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--color-heading);
+  margin-bottom: 1rem;
+}
+
+.herb-btn {
+  background-color: var(--color-heading);
+  color: var(--bg-content);
+  border: none;
+  font-weight: bold;
+}
+
+.herb-btn:hover,
+.herb-btn:focus {
+  background-color: var(--color-link-hover);
+  color: var(--bg-content);
+}
+
+.herb-result h3 {
+  color: var(--color-heading);
+  margin: 0.25rem 0 0.5rem;
+}
+
+.herb-result p {
+  margin-bottom: 0.4rem;
+}
+
+.herb-result-meta {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.herb-doses {
+  font-weight: bold;
+}
+
+.herb-rule {
+  background: var(--bg-blockquote);
+  border-left: 3px solid var(--border-blockquote);
+  padding: 0.3rem 0.6rem;
+}
+
+.herb-breakdown {
+  margin-top: 0.5rem;
+  background: var(--bg-details);
+  border: 1px solid var(--border-details);
+  border-radius: 0.375rem;
+  padding: 0.4rem 0.6rem;
+}
+
+.herb-breakdown summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.herb-steps {
+  font-size: 0.9rem;
+  margin: 0.5rem 0 0.25rem;
+  padding-left: 1.4rem;
+}
+
+.herb-steps li {
+  margin-bottom: 0.25rem;
+}
+
+.herb-notes h2 {
+  font-size: 1.25rem;
+  color: var(--color-heading);
+}
+
+.herb-notes ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 575.98px) {
+  .herb-card {
+    padding: 0.75rem;
+  }
+
+  .herb-dc {
+    font-size: 1.1rem;
+  }
+}

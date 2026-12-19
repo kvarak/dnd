@@ -1,0 +1,47 @@
+---
+title: "Herbalism Roller"
+layout: default
+permalink: /ResourcesTools/herbalism-roller
+extra_css: herbalism-roller.css
+---
+
+<h1>Herbalism Roller</h1>
+
+Roll for foraging using the <a href="../RulesCharacter/herbalism.html">Herbalism rules</a>.
+
+<div class="herb-roller">
+
+  <div class="herb-controls">
+    <form id="herb-form" class="herb-card" novalidate>
+      <fieldset class="mb-3">
+        <legend class="herb-legend">Terrain</legend>
+        <div id="herb-terrain" class="herb-terrain"></div>
+      </fieldset>
+
+      <div class="mb-3">
+        <label for="herb-month" class="form-label">Month: <output id="herb-month-name" for="herb-month">January</output></label>
+        <input id="herb-month" class="form-range" type="range" min="1" max="12" value="1" step="1" aria-valuetext="January">
+        <p id="herb-season" class="herb-season herb-season-out" aria-live="polite">Goblin rogue out of season.</p>
+      </div>
+
+      <p id="herb-dc" class="herb-dc" aria-live="polite"></p>
+
+      <button type="submit" id="herb-roll" class="btn btn-lg w-100 herb-btn">Forage</button>
+    </form>
+
+    <section class="herb-card herb-notes">
+      <h2>Special rules</h2>
+      <ul>
+        <li><strong>Foraging DC:</strong> 15, or 20 in Arctic and Desert terrain.</li>
+        <li><strong>Goblin rogue:</strong> yields 2x only from August to November, otherwise rerolled.</li>
+        <li><strong>Sakrash, Devilweed, Desna's Gift and Draaf:</strong> yield 2x the rolled amount.</li>
+        <li><strong>Oilosse:</strong> yields only one dose.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section id="herb-results" class="herb-results" aria-live="polite" aria-label="Foraging results"></section>
+
+</div>
+
+<script src="{{ site.baseurl }}/assets/js/herbalism-roller.js?v={{ site.time | date: '%s' }}"></script>
