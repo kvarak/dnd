@@ -5,47 +5,13 @@ layout: default
 
 # Age Ailments
 
-Age leaves its mark on everyone and the older characters feel it. This table is mainly a roleplaying tool. It is meant to give a character some texture, like a creaky knee, a favourite complaint or a habit that makes them who they are. It isn't meant to optimise or punish.
+Age leaves its mark on every character. The age ailments on this page are a source of roleplaying flavour, not a mandatory rules system or a way to make older characters weaker.
 
-Every ailment comes with a drawback and a perk, so none of them is purely a curse. Don't treat the effects as a strict rules burden. Lean into the flavor, play it up when it's fun and let the mechanics back you up when it matters. If an effect gets in the way of the game, talk to your DM and adjust it. Take what works, leave the rest.
+The GM decides how these optional ailments are used. Work together to choose a number that fits the character and their background, or roll 1d20 for each ailment you decide to add. You may also choose a specific ailment when it naturally fits the character's history, habits or personality. A retired veteran might have an old injury that aches, while a hard-lived traveller might have bad lungs or a trick knee.
 
-Use the age bracket to see how many ailments a character has. Then roll 1d20 on the ailment table for each one. If you roll the same ailment twice, reroll or let it get worse.
+Keep the result playful and appropriate to the character. One ailment can suggest a memorable quirk, while several can help tell a longer life story. These options don't need to scale with every year of age or be assigned to every character.
 
-### Number of ailments by life stage
-
-| Life stage | Ailments |
-|---|---|
-| Young | 0 |
-| Adult | 0 (1 if a d6 roll is 6) |
-| Mature | 1d3 - 1 |
-| Middle-aged | 1d3 |
-| Old | 1d4 |
-| Venerable | 2d3 |
-
-
-### Life stages by folk
-
-Find your folk in the first column and see which life stage your character's age falls in. Then use the stage in the table above for the number of ailments. A "–" means the stage doesn't apply to that folk.
-
-| Folk | Young | Adult | Mature | Middle-aged | Old | Venerable |
-|---|---|---|---|---|---|---|
-| Aarakocra, Grung, Kunek | ≤2 | 3–7 | 8–13 | 14–18 | 19–25 | 26+ |
-| Bullywug, Ratfolk, Vulpine | ≤9 | 10–17 | 18–25 | 26–35 | 36–40 | 41+ |
-| Kenku, Lizardfolk, Ozo | ≤11 | 12–20 | 21–30 | 31–40 | 41–50 | 51+ |
-| Charau-ka | ≤9 | 10–20 | 21–35 | 36–45 | 46–55 | 56+ |
-| Catfolk, Half-orc | ≤13 | 14–25 | 26–35 | 36–50 | 51–60 | 61+ |
-| Dragonborn | ≤14 | 15–25 | 26–40 | 41–55 | 56–65 | 66+ |
-| Human, Selkie, Shifter, Changeling, Ursine | ≤17 | 18–30 | 31–40 | 41–50 | 51–60 | 61+ |
-| Aasimar, Tiefling | ≤17 | 18–35 | 36–50 | 51–70 | 71–85 | 86+ |
-| Kobold | ≤5 | 6–30 | 31–50 | 51–75 | 76–95 | 96+ |
-| Genasi | ≤17 | 18–35 | 36–60 | 61–80 | 81–100 | 101+ |
-| Halfling | ≤19 | 20–45 | 46–70 | 71–95 | 96–125 | 126+ |
-| Deep gnome | ≤25 | 26–70 | 71–115 | 116–160 | 161–205 | 206+ |
-| Dhampir, Varkind | ≤17 | 18–75 | 76–130 | 131–185 | 186–245 | 246+ |
-| Dwarf | – | 0–100 | 101–200 | 201–300 | 301–400 | 401+ |
-| Gnome | ≤40 | 41–130 | 131–225 | 226–315 | 316–405 | 406+ |
-| Floran | ≤19 | 20–215 | 216–410 | 411–605 | 606–805 | 806+ |
-| Elf | ≤19 | 20–80 | 81+ | - | – | – |
+Every ailment comes with a drawback and a perk, so none of them is purely a curse. Don't treat the effects as a strict rules burden. Lean into the flavour, play it up when it's fun and let the mechanics back you up when it matters. If an effect gets in the way of the game, talk to the GM and adjust it. Take what works and leave the rest.
 
 ### Ailment table (1d20)
 
@@ -66,8 +32,8 @@ Find your folk in the first column and see which life stage your character's age
 | 13 | Old injury aches | Taps the sore spot meaningfully. | Disadvantage on checks using that body part during bad weather. | Choose a body part. Advantage on Insight when talking about battle scars or old wars. |
 | 14 | Stubborn and stern | Folds arms, shakes head. | Disadvantage on being persuaded or changing your mind. | Advantage on saves against charm and mind-affecting effects. |
 | 15 | Sensitive stomach | Won't eat anything new. | Disadvantage on saves against poison and bad food. | Advantage on checks to identify food and drink, and to detect spoilage. |
-| 16 | Nostalgic | Starts stories with "When I was young...". | Causes social friction: disadvantage on the first impression with younger folk. | Advantage on checks to recall how things used to be, such as old customs, ruins, and former rulers. |
-| 17 | Frail | Moves slowly and carefully. | Disadvantage on Constitution saves against disease, exhaustion, and cold. | Advantage on Dexterity saves. You know where not to be. |
+| 16 | Nostalgic | Starts stories with "When I was young...". | Causes social friction: disadvantage on the first impression with younger folk. | Advantage on checks to recall how things used to be, such as old customs, ruins and former rulers. |
+| 17 | Frail | Moves slowly and carefully. | Disadvantage on Constitution saves against disease, exhaustion and cold. | Advantage on Dexterity saves. You know where not to be. |
 | 18 | Sore hip | Sits at every chance. | Can't jump or climb without help. | Advantage on checks to stay put, hold a position or resist being moved. |
 | 19 | Wisdom of age | Tired of anything modern. | Disadvantage on checks involving new or unfamiliar technology and trends. | Advantage on one knowledge check, chosen when you gain this ailment. |
 | 20 | Stooped posture | Peers at everything from under bushy brows. | Disadvantage on checks that rely on standing tall, such as Intimidation or being noticed in a crowd. | Advantage on Stealth checks, since people overlook the old and hunched. |
